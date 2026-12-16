@@ -1,91 +1,167 @@
 <!doctype html>
 <html lang="zh-Hans">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f8f5ee">
-<title>Yoloscope · 流氓叙事</title>
-<meta name="description" content="人生只此一次，故事可以重写。在 Yoloscope 看《流氓叙事》片头，选一件渡口旧物，走进六个人的故事。">
-<link rel="canonical" href="https://yoloscope.github.io/">
-<link rel="icon" href="assets/lens.svg" type="image/svg+xml">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Yoloscope">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:title" content="Yoloscope · 流氓叙事">
-<meta property="og:description" content="六个人，记得同一场雨。你想先听谁讲？">
-<meta property="og:url" content="https://yoloscope.github.io/">
-<meta property="og:image" content="https://yoloscope.github.io/assets/pier.webp">
-<meta property="og:image:width" content="1672">
-<meta property="og:image:height" content="941">
-<meta property="og:image:alt" content="雨夜渡口与六件旧物">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://yoloscope.github.io/assets/pier.webp">
-<link rel="stylesheet" href="studio.css">
-<script defer src="studio.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Yoloscope · 个人工作室</title>
+  <meta name="description" content="Yoloscope 个人工作室的作品集。走进互动影游《流氓叙事》，或打开钢琴谱库，从喜欢的几小节开始练琴。">
+  <meta name="theme-color" content="#f9f7f1">
+  <link rel="canonical" href="https://yoloscope.github.io/">
+  <link rel="icon" href="assets/lens.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Yoloscope">
+  <meta property="og:title" content="Yoloscope · 个人工作室">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:description" content="在这里玩一段故事，或是弹一首喜欢的歌。">
+  <meta property="og:url" content="https://yoloscope.github.io/">
+  <meta property="og:image" content="https://yoloscope.github.io/assets/studio-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image:alt" content="Yoloscope 个人工作室">
+  <link rel="stylesheet" href="portfolio.css">
+  <script src="portfolio.js" defer></script>
+  <noscript><style>[data-panel]{display:none}</style></noscript>
 </head>
 <body>
-<div class="wrap">
-<header>
-<a class="brand" href="./" aria-label="Yoloscope 首页"><img src="assets/lens.svg" width="40" height="40" alt=""><span>Yoloscope</span></a>
-<nav aria-label="工作室"><button data-open="about">关于工作室</button><span class="hair"></span><button data-open="share"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.7"/><circle cx="5.5" cy="12" r="2.7"/><circle cx="18" cy="19" r="2.7"/><path d="m8 10.6 7.5-4.3M8 13.4l7.5 4.3"/></svg>分享</button></nav>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <defs>
+    <symbol id="share-icon" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="5.5" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.1 10.5 7.3-4.1m-7.3 7.1 7.3 4.1"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="north-east" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.1c0-1.2 1.3-1.9 2.2-1.3l12 7.9a1.55 1.55 0 0 1 0 2.6l-12 7.9A1.44 1.44 0 0 1 6 20z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+    <symbol id="game" viewBox="0 0 24 24"><path d="M8 5.5h8c3.2 0 4.2 2.4 5.1 6.4l.85 4.15a2.5 2.5 0 0 1-4.25 2.24L15 15.5H9l-2.7 2.8a2.5 2.5 0 0 1-4.25-2.25l.85-4.15C3.8 7.9 4.8 5.5 8 5.5Z"/><path d="M6 10.7h4m-2-2v4m7-1.25v.1m2.4-2v.1"/></symbol>
+    <symbol id="music" viewBox="0 0 24 24"><path d="M9 17V6l11-3v11m-11-4 11-3"/><ellipse cx="5.9" cy="17.9" rx="3.1" ry="2.5"/><ellipse cx="16.9" cy="14.9" rx="3.1" ry="2.5"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path d="M4 5h1m4 0h11M4 12h1m4 0h11M4 19h1m4 0h11"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M4.5 16H4a1.5 1.5 0 0 1-1.5-1.5V5A2.5 2.5 0 0 1 5 2.5h9.5A1.5 1.5 0 0 1 16 4v.5"/></symbol>
+  </defs>
+</svg>
+<header class="wrap topbar">
+  <a class="brand" href="./" aria-label="Yoloscope 首页"><img src="assets/lens.svg" width="40" height="40" alt="">Yoloscope</a>
+  <nav aria-label="工作室">
+    <button type="button" data-panel="about">关于工作室</button>
+    <span class="divider"></span>
+    <button type="button" data-panel="share"><svg aria-hidden="true"><use href="#share-icon"/></svg>分享</button>
+  </nav>
 </header>
-<main>
-<article>
-<div class="eyebrow"><span>互动影游</span><i></i>广府 · 布雷诺</div>
-<h1><img src="assets/title.webp" width="2172" height="724" alt="流氓叙事" fetchpriority="high"></h1>
-<h2>六个人，记得同一场雨。</h2>
-<p class="story">从渡口的六件旧物里挑一件，听它的主人讲一段往事。故事走到岔路口，换你做决定。</p>
-<div class="actions">
-<a class="play" href="./liumang-xushi/">进入游戏<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
-<button data-open="cinema" class="watch"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6.7 3.9a.7.7 0 0 1 1-.58l13 8.09a.7.7 0 0 1 0 1.18l-13 8.09a.7.7 0 0 1-1-.58Z"/></svg></span><span>观看片头</span><time datetime="PT58S">00:58</time></button>
-</div>
-</article>
-<section class="gallery" aria-label="作品画面" aria-roledescription="画廊">
-<button id="enlarge" class="photo" aria-label="放大查看渡口的六件旧物">
-<span class="still"><img src="assets/pier.webp" alt="黄昏渡口，窗外亮起街灯，桌上放着旧手表、照相机、八音盒、蓝蝶戒指、红桃 A 和孤挺花。" class="main-shot" fetchpriority="high"></span>
-<span class="expand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></span>
-</button>
-<div class="rail"><div class="thumbs" role="group" aria-label="选择画面"><button class="thumb" data-id="0" aria-label="查看渡口的六件旧物" aria-pressed="true"><span><img src="assets/pier.webp" alt="" class="main-shot" loading="lazy" decoding="async"></span></button>
-<button class="thumb" data-id="1" aria-label="查看雨里的老街" aria-pressed="false"><span><img src="assets/canal.webp" alt="" class="first" loading="lazy" decoding="async"></span></button>
-<button class="thumb" data-id="2" aria-label="查看街市的午后" aria-pressed="false"><span><img src="assets/market.webp" alt="" class="first" loading="lazy" decoding="async"></span></button>
-<button class="thumb" data-id="3" aria-label="查看蓝蝶与花园" aria-pressed="false"><span><img src="assets/garden.webp" alt="" class="first" loading="lazy" decoding="async"></span></button>
-<button class="thumb" data-id="4" aria-label="查看靠岸之前" aria-pressed="false"><span><img src="assets/ferry.webp" alt="" class="last" loading="lazy" decoding="async"></span></button></div><div class="controls"><span class="numbers" aria-hidden="true"><b data-current>01</b><i></i>05</span><button class="prev round" data-nudge="-1" aria-label="上一张"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H4m7-7-7 7 7 7"/></svg></button><button class="next round" data-nudge="1" aria-label="下一张"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div></div>
-<span class="sr" aria-live="polite" id="sceneLabel">渡口的六件旧物</span>
-</section>
+<main class="wrap">
+  <section aria-labelledby="heading">
+    <div class="catalog-bar">
+      <h1 id="heading">作品集<svg class="spark" viewBox="0 0 42 38" aria-hidden="true"><path d="M5 18Q9 7 10 4M14 23Q23 15 29 11M21 31Q32 28 38 28"/></svg></h1>
+      <div class="tools" hidden>
+        <div class="filters" role="group" aria-label="按类别筛选"></div>
+        <span class="divider"></span>
+        <div class="modes" role="group" aria-label="显示方式">
+          <button type="button" aria-label="网格视图" title="网格视图" data-mode="grid" aria-pressed="true"><svg aria-hidden="true"><use href="#grid"/></svg></button>
+          <button type="button" aria-label="列表视图" title="列表视图" data-mode="list" aria-pressed="false"><svg aria-hidden="true"><use href="#list"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <p class="sr" id="result" role="status"></p>
+    <!-- Add a project as one article. Categories and counters are read from the articles. -->
+    <div class="projects" data-view="grid">
+      <article class="project" data-kind="游戏">
+        <div class="artwork">
+          <a class="cover" href="./liumang-xushi/" aria-label="进入游戏《流氓叙事》">
+            <img src="assets/pier.webp" width="1672" height="941" alt="渡口的暮色里，桌上放着相机、八音盒和一张红桃 A。" fetchpriority="high">
+          </a>
+          <button type="button" class="preview" data-panel="trailer" aria-label="观看《流氓叙事》片头，58 秒">
+            <svg aria-hidden="true"><use href="#play"/></svg>观看片头<time datetime="PT58S">0:58</time>
+          </button>
+        </div>
+        <div class="details">
+          <div class="type"><svg aria-hidden="true"><use href="#game"/></svg>互动影游</div>
+          <h2><a href="./liumang-xushi/">流氓叙事</a></h2>
+          <p>六个人，记得同一场雨。你想先听谁讲？</p>
+          <div class="actions">
+            <a class="launch" href="./liumang-xushi/">进入游戏<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="more" href="./story.html">作品介绍</a>
+          </div>
+        </div>
+      </article>
+      <article class="project" data-kind="音乐">
+        <div class="artwork">
+          <a class="cover" href="./piano-library/" aria-label="打开钢琴谱库">
+            <img src="assets/piano.webp" width="1672" height="941" alt="清晨的光落在海边琴房的琴键和摊开的乐谱上。" fetchpriority="high">
+          </a>
+          <button type="button" class="preview" data-panel="listen" aria-label="试听 Another Day of Sun 钢琴示范">
+            <svg aria-hidden="true"><use href="#play"/></svg>试听钢琴<time datetime="PT3M46S">3:46</time>
+          </button>
+        </div>
+        <div class="details">
+          <div class="type"><svg aria-hidden="true"><use href="#music"/></svg>音乐工具</div>
+          <h2><a href="./piano-library/">钢琴谱库</a></h2>
+          <p>跟着五线谱和亮起的琴键，从喜欢的几小节开始练。</p>
+          <div class="actions">
+            <a class="launch" href="./piano-library/">打开谱库<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <button type="button" class="more" data-panel="guide">跟弹指南</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
 </main>
-<footer><span class="motto">人生只此一次，故事可以重写。</span><div><button data-open="notes">游玩须知</button><span class="hair"></span><span class="credit">© 2026 Yoloscope</span></div></footer>
-</div>
-<dialog id="about" aria-labelledby="about-title" class="panel">
-<button aria-label="关闭" class="close round" data-dismiss><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button><div class="brand"><img src="assets/lens.svg" width="40" height="40" alt=""><span>Yoloscope</span></div>
-<h2 id="about-title">人生只此一次，<br>故事可以重写。</h2>
-<p>Yoloscope 的名字来自 YOLO 和「镜头」的联想。换一个人看，同一场雨就有了另一种讲法。</p>
-<p>在《流氓叙事》里，有人把一张红桃 A 当成船票，有人一直记得八音盒卡住的第三个音。你可以跟一个人走到最后，再回到渡口，听另一个人讲。</p>
-<button class="text-button" data-dismiss>回到作品 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+<footer class="wrap lower">
+  <span>© 2026 Yoloscope</span>
+  <a href="https://github.com/yoloscope" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true"><use href="#north-east"/></svg></a>
+</footer>
+<dialog id="about" aria-labelledby="about-title">
+  <button type="button" data-close aria-label="关闭"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <div class="panel">
+    <img src="assets/lens.svg" width="44" height="44" alt="">
+    <h2 id="about-title">关于 Yoloscope</h2>
+    <p>这是我的个人工作室。Yoloscope 的名字来自 YOLO 和「镜头」。</p>
+    <p>《流氓叙事》让你从六个人的视角走过同一场雨。钢琴谱库源自我学琴时的一个愿望，想一边听，一边看清下一拍该按哪个键。</p>
+    <p>以后的新作品，也会收在这里。</p>
+    <button type="button" class="launch" data-close>回到作品集<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+  </div>
 </dialog>
-<dialog id="share" aria-labelledby="share-title" class="panel">
-<button aria-label="关闭" class="close round" data-dismiss><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button><h2 id="share-title">分享 Yoloscope</h2>
-<div class="codebox"><img src="assets/studio.png" alt="扫码打开 Yoloscope 工作室首页" width="222" height="222"></div>
-<p class="address">yoloscope.github.io</p>
-<button class="play copy" id="copy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></svg>复制网址</button>
-<a class="text-button download" href="assets/studio.png" download="Yoloscope-QR.png">保存二维码 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
-<div id="copied" role="status"></div>
+<dialog id="share" aria-labelledby="share-title">
+  <button type="button" data-close aria-label="关闭"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <div class="panel center">
+    <h2 id="share-title">分享工作室</h2>
+    <img class="qr" width="218" height="218" src="assets/studio.png" alt="Yoloscope 工作室首页二维码" loading="lazy">
+    <a class="address" href="https://yoloscope.github.io/">yoloscope.github.io</a>
+    <div class="choices"><button type="button" class="launch" id="copy-link"><svg aria-hidden="true"><use href="#copy"/></svg>复制网址</button>
+    <a href="assets/studio.png" class="more" download="Yoloscope.png">保存二维码</a></div>
+    <div class="notice" id="copy-state" role="status"></div>
+  </div>
 </dialog>
-<dialog id="notes" class="panel" aria-labelledby="notes-title">
-<button aria-label="关闭" class="close round" data-dismiss><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button><h2 id="notes-title">游玩须知</h2>
-<h3>六个人，七条路线</h3><p>可用手机或电脑浏览器直接游玩。程聿怀有男生、女生两个版本，分开存档。重玩时可以从「回看」回到之前的决定。</p>
-<h3>关于存档</h3><p>进度留在当前设备和浏览器中。换设备或从<a href="https://zhaohe33.github.io/liumang-xushi/" target="_blank" rel="noopener">旧站</a>接着玩时，先在原站「存档 → 全部人物备份」中导出，再到新站导入。导入会替换新站全部进度。</p>
-<h3>内容提示</h3><p>故事涉及战争、家庭暴力、儿童受害、疾病、死亡和创伤，建议成年玩家体验。</p>
-<p class="source">根据《流氓叙事》改编。插画由生成式工具辅助绘制，配乐为本版合成。</p>
+<dialog id="guide" aria-labelledby="guide-title">
+  <button type="button" data-close aria-label="关闭"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <div class="panel">
+    <div class="type"><svg aria-hidden="true"><use href="#music"/></svg>钢琴谱库</div>
+    <h2 id="guide-title">第一次跟弹</h2>
+    <ol>
+      <li><strong>听一遍。</strong>选一首曲子，点「整首示范」听双手怎么配合。</li>
+      <li><strong>放慢练。</strong>挑一小段，先分手练。金色是右手，青色是左手，拇指到小指从 1 数到 5。</li>
+      <li><strong>对准亮键。</strong>音块落到琴键时按下，灯灭时松开。弹稳后再合手，慢慢提速。</li>
+    </ol>
+    <div class="choices"><a class="launch" href="./piano-library/">打开谱库<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="more" href="./piano-library/practice-qr.png" target="_blank" rel="noopener">平板扫码</a></div>
+  </div>
 </dialog>
-<dialog id="cinema" class="dark" aria-labelledby="film-name">
-<div class="darktop"><h2 id="film-name">流氓叙事 <span>· 片头短片</span></h2><button aria-label="关闭" class="close round" data-dismiss><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
-<video controls playsinline preload="none" poster="assets/pier.webp" aria-label="流氓叙事 58 秒片头，内含中文字幕和音乐" src="assets/opening.mp4"></video>
-<div class="darkfoot"><span>六个人，记得同一场雨。</span><a class="text-button" href="./liumang-xushi/">进入游戏 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+<dialog id="trailer" class="cinema" aria-labelledby="film-title">
+  <div class="bar"><h2 id="film-title">流氓叙事 <small>片头短片</small></h2>
+    <button type="button" data-close aria-label="关闭"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  </div>
+  <video playsinline controls preload="none" poster="assets/pier.webp" aria-label="《流氓叙事》片头短片，含中文字幕和音乐" src="assets/opening.mp4"></video>
+  <div class="bar"><a class="more" href="./story.html">作品介绍</a><a class="next" href="./liumang-xushi/">进入游戏<svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
 </dialog>
-<dialog id="viewer" class="dark" aria-labelledby="shot-title">
-<div class="darktop"><h2 id="shot-title">流氓叙事 <span>· 画面选集</span></h2><button aria-label="关闭" class="close round" data-dismiss><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
-<div class="lightbox"><span class="still"><img src="assets/pier.webp" alt="" class="main-shot" loading="lazy" decoding="async"></span></div>
-<div class="darkfoot"><span id="stillCaption" aria-live="polite">渡口的六件旧物</span><div class="controls"><span class="numbers" aria-hidden="true"><b data-current>01</b><i></i>05</span><button class="prev round" data-nudge="-1" aria-label="上一张"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H4m7-7-7 7 7 7"/></svg></button><button class="next round" data-nudge="1" aria-label="下一张"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div></div>
+<dialog id="listen" class="music" aria-labelledby="music-title">
+  <button type="button" data-close aria-label="关闭"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <img class="sleeve" src="assets/piano.webp" alt="" width="1672" height="941" loading="lazy">
+  <div class="panel">
+    <div class="type"><svg aria-hidden="true"><use href="#music"/></svg>钢琴独奏</div>
+    <h2 id="music-title">Another Day of Sun</h2>
+    <p>《爱乐之城》 · Justin Hurwitz</p>
+    <audio aria-label="Another Day of Sun 钢琴独奏示范" controls preload="none" src="./piano-library/another-day-of-sun.mp3"></audio>
+    <div class="choices"><a class="launch" href="./piano-library/another-day-of-sun.html">跟弹这首<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a href="./piano-library/another-day-of-sun.pdf" class="more" target="_blank" rel="noopener">查看琴谱</a></div>
+  </div>
 </dialog>
 </body>
 </html>
