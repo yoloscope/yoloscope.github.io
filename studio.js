@@ -1,45 +1,29 @@
 'use strict'
 const one=(s,root=document)=>root.querySelector(s)
 const many=s=>Array.from(document.querySelectorAll(s))
-const viewer=one('#viewer'),cinema=one('#cinema'),movie=one('video')
+const viewer=one('#viewer')
 const gallery=[
- [
-  "pier",
-  "渡口的六件旧物",
-  "黄昏渡口，窗外亮起街灯，桌上放着旧手表、照相机、八音盒、蓝蝶戒指、红桃 A 和孤挺花。",
-  "main-shot"
- ],
- [
-  "canal",
-  "雨里的老街",
-  "雨丝落进水巷，对岸的小店亮起了灯。",
-  "first"
- ],
- [
-  "market",
-  "街市的午后",
-  "橙子摊前，一位头裹花布的女人站在阳光里。",
-  "first"
- ],
- [
-  "garden",
-  "蓝蝶与花园",
-  "斜阳穿过花园，一只蓝蝴蝶落在白花间。",
-  "first"
- ],
- [
-  "ferry",
-  "靠岸之前",
-  "船尾的栏杆绕着灯光，夜色里，山城就在对岸。",
-  "last"
- ]
-]
-const scenesEN = [
- ['Six keepsakes at the pier', 'A watch, camera, music box, butterfly ring, ace of hearts and amaryllis on a table at dusk.'],
- ['Old street in the rain', 'Rain falls on the canal as shop lights come on across the water.'],
- ['Afternoon at the market', 'A woman in a floral headscarf stands in the sun beside a stall of oranges.'],
- ['The blue butterfly', 'A blue butterfly settles among white flowers in the evening light.'],
- ['Approaching the shore', 'From the stern, the hillside city glows on the opposite bank.']
+  [
+    "photos/story.jpg",
+    "老式照相机 · 情境摄影",
+    "Camera · Scene photograph",
+    "双镜头老相机放在一本书上。",
+    "A vintage twin-lens camera on a book."
+  ],
+  [
+    "screens/story-menu.jpg",
+    "游戏截图 · 故事前言",
+    "Game screen · Prologue",
+    "故事前言介绍雨夜渡口的六件旧物。",
+    "The game prologue introduces the six objects at the ferry landing."
+  ],
+  [
+    "screens/story-path.jpg",
+    "游戏截图 · 回看与分支",
+    "Game screen · Replay",
+    "操作指南介绍回看、换一个决定和原作路线。",
+    "The in-game guide to replaying a choice or returning to the original narrative."
+  ]
 ]
 const t = studioLanguage.text
 function localise(){
@@ -53,14 +37,15 @@ function localise(){
 let current=0,swiped=false
 function choose(index){
  current=(index+gallery.length)%gallery.length
- const [asset,zhTitle,zhAlt,frame]=gallery[current]
- const title=t(zhTitle,scenesEN[current][0]),alt=t(zhAlt,scenesEN[current][1])
+ const [asset,zhTitle,enTitle,zhAlt,enAlt]=gallery[current]
+ const title=t(zhTitle,enTitle),alt=t(zhAlt,enAlt)
  for(const el of many('.still img')){
-  el.className=frame
+  el.className=current?'capture':'main-shot'
   el.alt=alt
-  el.src='assets/'+asset+'.webp'
+  el.src='assets/'+asset
  }
- viewer.classList.toggle('wide',current!==0)
+ one('#image-source').hidden=current!==0
+ viewer.classList.toggle('capture-view',current!==0)
  many('.thumb').forEach((b,i)=>b.setAttribute('aria-pressed',i===current))
  many('[data-current]').forEach(el=>el.textContent=String(current+1).padStart(2,'0'))
  one('#stillCaption').textContent=one('#sceneLabel').textContent=title
@@ -71,10 +56,6 @@ many('[data-nudge]').forEach(el=>el.addEventListener('click',()=>choose(current+
 function openPanel(panel){
  if(panel.open)return
  panel.showModal()
- if(panel===cinema){
-   movie.currentTime=0
-   movie.play().catch(()=>{})
- }
  if(panel.id==='share')one('#copied').textContent=''
 }
 many('[data-open]').forEach(b=>b.addEventListener('click',()=>openPanel(document.getElementById(b.dataset.open))))
@@ -90,8 +71,6 @@ many('dialog').forEach(el=>{
   if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)el.close()
  })
 })
-cinema.addEventListener('close',()=>movie.pause())
-addEventListener('pagehide',()=>{movie.pause();if(cinema.open)cinema.close()})
 addEventListener('keydown',e=>{
  const opened=one('dialog[open]')
  if(e.altKey||e.ctrlKey||e.metaKey||(opened&&opened!==viewer))return

@@ -16,16 +16,17 @@
   <meta property="og:locale" content="zh_CN">
   <meta property="og:description" content="剧本杀、钢琴、滑雪和智能眼镜。Explore story games, piano practice, ski maps and smart glasses.">
   <meta property="og:url" content="https://yoloscope.github.io/">
-  <meta property="og:image" content="https://yoloscope.github.io/assets/portfolio-social.jpg">
+  <meta property="og:image" content="https://yoloscope.github.io/assets/studio-tour.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta property="og:image:alt" content="Yoloscope · 雪山湖畔的琴房，桌上有相机、面具、放大镜与眼镜">
-  <link rel="preload" as="image" href="assets/pier.webp" fetchpriority="high">
-  <link rel="stylesheet" href="language.css?v=5">
-  <link rel="stylesheet" href="portfolio.css?v=5">
-  <script defer src="language.js?v=5"></script>
-  <script defer src="portfolio.js?v=5"></script>
+  <meta property="og:image:alt" content="Yoloscope · 六个项目的实拍封面与眼镜产品图">
+  <link rel="preload" as="image" href="assets/photos/story.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="language.css?v=6">
+  <link rel="stylesheet" href="portfolio.css?v=6">
+  <link rel="stylesheet" href="screens.css?v=6">
+  <script defer src="language.js?v=6"></script>
+  <script defer src="portfolio.js?v=6"></script>
   <noscript><style>.js-only,.hero,header nav,.tools,.desc-link{display:none!important}.fallback{display:block!important}</style></noscript>
 </head>
 <body>
@@ -98,140 +99,182 @@
     <div class="projects" data-view="grid">
       <section class="collection" aria-labelledby="jubensha">
         <h3 class="collection-name" id="jubensha" data-en="Jubensha · Story games">剧本杀</h3>
-        <article class="project" data-id="story" data-kind="剧本杀" data-art="pier" data-alt="雨中的渡口，旧相机与八音盒映着落日的金光" data-en-data-alt="A camera and a music box catch the last light at a rainy ferry landing." data-feature="trailer" data-label="观看片头" data-en-data-label="Watch intro" data-time="0:58">
+        <article class="project" data-id="story" data-kind="剧本杀" data-cover="assets/photos/story.jpg" data-alt="书上摆着一台老式双镜头相机" data-en-data-alt="A vintage twin-lens camera resting on a book.">
           <a class="art" href="https://yoloscope.github.io/liumang-xushi/" data-detail aria-label="介绍流氓叙事" data-en-aria-label="About Rogue Tales">
-            <img src="assets/canal.webp" alt="雨夜的老街，路灯照亮电车与行人" data-en-alt="A tram passes pedestrians on a lamplit street in the rain." loading="eager" decoding="async" width="1254" height="1254">
+            <img src="assets/photos/story.jpg" alt="书上摆着一台老式双镜头相机" data-en-alt="A vintage twin-lens camera resting on a book." loading="eager" decoding="async" width="1680" height="960">
           </a>
           <div class="info">
-            <div class="type"><svg aria-hidden="true"><use href="#film"/></svg><span data-en="Interactive film">互动影游</span></div>
+            <div class="type"><svg aria-hidden="true"><use href="#film"/></svg><span data-en="Interactive film">互动影游</span><small data-en="6 characters · 7 paths">6 位人物 · 7 条路线</small></div>
             <h4><a href="https://yoloscope.github.io/liumang-xushi/" data-detail data-en="Rogue Tales">流氓叙事</a></h4>
-            <p class="tagline" data-en="Six people remember the same rain. Whose story will you hear first?">六个人，记得同一场雨。你想先听谁讲？</p>
+            <p class="tagline" data-en="Pick a keepsake at the ferry landing and follow its owner through Guangfu and Breno. Return as someone else and see what they remember about the same rainy night.">从渡口的六件旧物中挑一件，跟着它的主人走进广府与布雷诺。换个角色再来一次，同一场雨里会多出另一段记忆。</p>
+            <p class="pitch" hidden data-en="One frame of film is left. At the ferry landing in the rain, whose story will you hear first?">照相机里只剩最后一格胶卷。雨夜的渡口，你会先听谁的故事？</p>
             <div class="actions">
               <a class="direct" href="https://yoloscope.github.io/liumang-xushi/" aria-label="流氓叙事，进入游戏" data-en-aria-label="Play now · Rogue Tales" data-en="Play now">进入游戏<svg aria-hidden="true"><use href="#north-east"/></svg></a>
-              <a class="desc-link" href="#project/story" data-detail aria-label="查看流氓叙事的作品介绍" data-en-aria-label="About Rogue Tales" data-en="Overview">作品介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+              <a class="desc-link" href="#project/story" data-detail aria-label="查看流氓叙事的作品介绍" data-en-aria-label="About Rogue Tales" data-en="Project tour">图文介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
             </div>
           </div>
-          <template>
-            <p class="intro" data-en="Why would anyone try to board a ferry with the ace of hearts? Pick one of six keepsakes on the pier and follow its owner from Guangfu to Breno.">一张红桃 A，为什么会被当作船票？从渡口的六件旧物中挑一件，走进它的主人在广府与布雷诺的往事。</p>
+          <template class="description">
+            <p class="intro" data-en="Cheng Zouliu has one exposure left. Miao Hongmo’s music box catches on the third note. Each of six objects opens a different life.">程走柳的相机只剩一格胶卷，缪宏谟的八音盒总在第三个音卡住。桌上的六件旧物，分别通向一个人的往事。</p>
             <dl>
-              <div><dt data-en="Six lives, seven paths">六个人，七条路</dt><dd data-en="Start again as someone else to see what you missed the first time.">换一个角色重新出发，才会看见上一次错过的片段。</dd></div>
-              <div><dt data-en="A second chance">可以回头的决定</dt><dd data-en="Revisit a turning point in the story and try a different choice.">在「回看」里回到分岔口，试着做一次不同的选择。</dd></div>
+              <div><dt data-en="Pick a point of view">先替一个人做决定</dt><dd data-en="The watch leads to Jiang Bojia. The ace of hearts belongs to Delilah. Cheng Yuhuai has two versions, each with its own choices and saves.">选旧手表，听蒋伯驾的往事。拿起红桃 A，跟着黛利拉出发。程聿怀有男女两版，各有分支和存档。</dd></div>
+              <div><dt data-en="Try the other answer">如果当时换个选择</dt><dd data-en="Watch how the others react. To try a different reply, rewind to that scene in Replay. The game backs up your progress first.">做完选择，先看身边的人如何回应。想改主意，打开「回看」退回那一幕，系统会先备份原来的进度。</dd></div>
+              <div><dt data-en="Compare two journeys">片尾再看这一路</dt><dd data-en="Your closing sequence revisits four decisions. The endings gallery lets you compare different paths to the same ending.">个人片尾会重放你的四次决定。在结局馆，能对照通往同一结局的不同选择。</dd></div>
             </dl>
-            <p class="note" data-en="In Chinese. Themes of war and trauma. Recommended for adults.">包含战争、创伤等情节，建议成年玩家体验。</p>
-            <div class="extras"><a class="small-link" href="./story.html" data-en="Story &amp; gallery ↗">故事与画廊 ↗</a></div>
+            <p class="note" data-en="In Chinese. Includes war, domestic violence and trauma. Recommended for adults.">涉及战争、家庭暴力和创伤，建议成年玩家体验。</p>
+            <div class="extras"><a class="small-link" href="./story.html" data-en="Meet the cast ↗">人物与旧物 ↗</a></div>
+          </template>
+          <template class="frames">
+            <figure data-file="story-menu.jpg"><b data-en="Prologue">故事前言</b><figcaption data-en="The prologue opens at the ferry landing. A watch ticks as a gust lifts the corner of the ace of hearts.">前言里的雨夜渡口。手表还在走，江风掀起了桌上那张红桃 A。</figcaption></figure>
+            <figure data-file="story-path.jpg"><b data-en="Replay">回看与分支</b><figcaption data-en="The in-game guide explains how to revisit a choice. Your four manual saves and unlocked endings stay intact.">操作指南里写着如何回到分岔点。回溯会保留四个手动存档和已收藏的结局。</figcaption></figure>
           </template>
         </article>
-        <article class="project" data-id="masks" data-kind="剧本杀" data-art="masks" data-alt="绛红幕布上，一白一青两副金边面具" data-en-data-alt="Two gold-edged masks rest on a crimson theatre curtain.">
+        <article class="project" data-id="masks" data-kind="剧本杀" data-cover="assets/photos/masks.jpg" data-alt="墙上展出的金色威尼斯面具" data-en-data-alt="Gold Venetian masks on display.">
           <a class="art" href="https://yoloscope.github.io/juben-tiepi-quiz/" data-detail aria-label="介绍剧本杀贴皮心测" data-en-aria-label="About Character Match">
-            <img src="assets/masks.webp" alt="绛红幕布上，一白一青两副金边面具" data-en-alt="Two gold-edged masks rest on a crimson theatre curtain." loading="eager" decoding="async" width="1672" height="941">
+            <img src="assets/photos/masks.jpg" alt="墙上展出的金色威尼斯面具" data-en-alt="Gold Venetian masks on display." loading="lazy" decoding="async" width="1680" height="960">
           </a>
           <div class="info">
-            <div class="type"><svg aria-hidden="true"><use href="#mask"/></svg><span data-en="Role-playing quiz">角色匹配</span></div>
+            <div class="type"><svg aria-hidden="true"><use href="#mask"/></svg><span data-en="Role-playing quiz">角色匹配</span><small data-en="8 stories · 48 characters">8 个剧本 · 48 位角色</small></div>
             <h4><a href="https://yoloscope.github.io/juben-tiepi-quiz/" data-detail data-en="Character Match">剧本杀贴皮心测</a></h4>
-            <p class="tagline" data-en="Which character would feel like a version of you?">如果故事里有一个人很像你，会是谁？</p>
+            <p class="tagline" data-en="Follow your instincts through six acts. Meet your two closest matches from eight stories, including Rogue Tales and Ru Gu.">跟着六幕故事凭直觉做选择，从《流氓叙事》《如故》等八个剧本里，找出和你最合拍的两位角色。</p>
+            <p class="pitch" hidden data-en="The banquet is over. Someone calls your name. Do you turn around or listen for footsteps?">夜宴刚散，身后忽然有人叫你的名字。你会回头，还是先听脚步声？</p>
             <div class="actions">
               <a class="direct" href="https://yoloscope.github.io/juben-tiepi-quiz/" aria-label="剧本杀贴皮心测，开始心测" data-en-aria-label="Find my match · Character Match" data-en="Find my match">开始心测<svg aria-hidden="true"><use href="#north-east"/></svg></a>
-              <a class="desc-link" href="#project/masks" data-detail aria-label="查看剧本杀贴皮心测的作品介绍" data-en-aria-label="About Character Match" data-en="Overview">作品介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+              <a class="desc-link" href="#project/masks" data-detail aria-label="查看剧本杀贴皮心测的作品介绍" data-en-aria-label="About Character Match" data-en="Project tour">图文介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
             </div>
           </div>
-          <template>
-            <p class="intro" data-en="Choosing a role for a mystery game? Follow your instincts through six acts to find a character whose choices feel familiar.">选角时，哪一段人生会让你觉得「这就是我」？在六幕故事里凭直觉做选择，找找与你最合拍的角色。</p>
+          <template class="description">
+            <p class="intro" data-en="A banquet has just ended. Someone calls your name as you cross the palace grounds. Do you turn around or listen for footsteps?">选角前，先试试自己会怎么做。夜宴散了，独自穿过宫巷时有人叫你。你会先回头，还是先听脚步声？</p>
             <dl>
-              <div><dt data-en="Pick your pace">从一个选择开始</dt><dd data-en="Take the 30-question quiz, or settle in for the 40- or 50-question version.">可以先做 30 题快速版，也可以用 40 或 50 题慢慢想。</dd></div>
-              <div><dt data-en="Compare your matches">看看相似在哪里</dt><dd data-en="See what you have in common with your top two characters, then rate the fit.">对照最贴合的角色和第二人选，再给这次匹配打个分。</dd></div>
+              <div><dt data-en="Set your preferences">先选你想怎么玩</dt><dd data-en="Match on personality alone or filter by role gender. Try 30 questions in about six minutes, or take the 40- or 50-question version.">默认只看性格，也能限定女性或男性角色。快速版 30 题，约 6 分钟。想多想一会儿，可以选 40 题精细版或 50 题深度版。</dd></div>
+              <div><dt data-en="Go with your first instinct">用第一反应走过六幕</dt><dd data-en="Start with the first act, “At First Light”. Pick what you would actually do. Extra questions help distinguish close matches.">从第一幕「灯火初明」开始，选当下你真会做的事。两个角色得分接近时，加测的问题能帮你分清差别。</dd></div>
+              <div><dt data-en="Take two names to the table">把两份结果带去选角</dt><dd data-en="Read what you share with both your closest match and the runner-up. Rate how well the results fit before you settle on a role.">结果会同时给出最匹配的角色和第二人选。分别读读相似之处，再给这次匹配打分。</dd></div>
             </dl>
-            <p class="note" data-en="A quiz in Chinese for players choosing a role, just for fun.">这是给剧本杀玩家的娱乐测试，结果供选角参考。</p>
+            <details><summary data-en="Which stories are included?">收录了哪些剧本？</summary><p data-en="Six characters each from Rogue Tales, Ru Gu, Qie Yun Tai, Zui Ling Yun, Qing Bai, Ye Pu Sa, Qiu Ji and Liu Fang.">《流氓叙事》《如故》《窃云台》《醉凌云》《青白》《野菩萨》《求己》《流芳》，每本六位角色。</p></details>
+            <p class="note" data-en="A Chinese-language quiz for fun and for choosing a role.">娱乐测试，结果供选角参考。</p>
+          </template>
+          <template class="frames">
+            <figure data-file="masks-question.jpg"><b data-en="Act I">第一幕</b><figcaption data-en="Act I opens with a voice in the palace corridor. Five answers offer different ways to read the caller’s intentions.">「灯火初明」的第一道题。五个答案，五种揣测来意的方式。</figcaption></figure>
+            <figure data-file="masks-setup.jpg"><b data-en="Setup">测试设置</b><figcaption data-en="The default is a 30-question personality match. You can adjust the role filter and the length before starting.">默认从「不限 · 只看内核」和 30 题开始，也可以在这里调整角色范围与题量。</figcaption></figure>
           </template>
         </article>
-        <article class="project" data-id="quiz" data-kind="剧本杀" data-art="quiz" data-alt="绿色台灯下，铜质放大镜照出档案上的指纹" data-en-data-alt="A brass magnifying glass reveals a fingerprint beneath a green desk lamp.">
+        <article class="project" data-id="quiz" data-kind="剧本杀" data-cover="assets/photos/quiz.jpg" data-alt="木桌上摊着旧报纸和手稿，旁边是书与墨水瓶" data-en-data-alt="Old papers, a stack of books and an inkwell on a wooden desk.">
           <a class="art" href="https://jvbensha-quiz.pages.dev/" data-detail aria-label="介绍剧本杀知识问答" data-en-aria-label="About Story Trivia">
-            <img src="assets/quiz.webp" alt="绿色台灯下，铜质放大镜照出档案上的指纹" data-en-alt="A brass magnifying glass reveals a fingerprint beneath a green desk lamp." loading="lazy" decoding="async" width="1672" height="941">
+            <img src="assets/photos/quiz.jpg" alt="木桌上摊着旧报纸和手稿，旁边是书与墨水瓶" data-en-alt="Old papers, a stack of books and an inkwell on a wooden desk." loading="lazy" decoding="async" width="1680" height="960">
           </a>
           <div class="info">
-            <div class="type"><svg aria-hidden="true"><use href="#search"/></svg><span data-en="Mystery games">剧情问答</span></div>
+            <div class="type"><svg aria-hidden="true"><use href="#search"/></svg><span data-en="Mystery games">剧情问答</span><small data-en="2 stories · 10 or 30 questions">2 套题库 · 每轮 10 或 30 题</small></div>
             <h4><a href="https://jvbensha-quiz.pages.dev/" data-detail data-en="Story Trivia">剧本杀知识问答</a></h4>
-            <p class="tagline" data-en="The game is over. How much of the story do you remember?">散场之后，试试还记得多少角色和剧情细节。</p>
+            <p class="tagline" data-en="Play a round of Rogue Tales or Liu Fang. Revisit the role you played, then try the whole cast to find details you missed.">《流氓叙事》和《流芳》各有一套题库。可以专答自己演过的角色，也能挑战全本，看看当时漏掉了哪些细节。</p>
+            <p class="pitch" hidden data-en="Who left what to whom? After the game, compare memories with the friends who played alongside you.">还记得谁把什么留给了谁？散场后，和同车的朋友各答一轮。</p>
             <div class="actions">
               <a class="direct" href="https://jvbensha-quiz.pages.dev/" aria-label="剧本杀知识问答，选本答题" data-en-aria-label="Take the quiz · Story Trivia" data-en="Take the quiz">选本答题<svg aria-hidden="true"><use href="#north-east"/></svg></a>
-              <a class="desc-link" href="#project/quiz" data-detail aria-label="查看剧本杀知识问答的作品介绍" data-en-aria-label="About Story Trivia" data-en="Overview">作品介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+              <a class="desc-link" href="#project/quiz" data-detail aria-label="查看剧本杀知识问答的作品介绍" data-en-aria-label="About Story Trivia" data-en="Project tour">图文介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
             </div>
           </div>
-          <template>
-            <p class="intro" data-en="Play a round with your original cast and compare the details each of you caught. Choose from two stories, Rogue Tales and Liu Fang.">和同车的朋友各答一轮，看看谁还记得那些当时一闪而过的细节。题库收录《流氓叙事》和《流芳》。</p>
+          <template class="description">
+            <p class="intro" data-en="Which two characters shared a keepsake in Rogue Tales? How did the 81 days of Jiangyin unfold in Liu Fang? Ask your group to reconstruct the timeline.">在《流氓叙事》里，一件旧物连着哪两个人？《流芳》里，江阴八十一日的故事又是怎样展开的？散场后，和同车的朋友再拼一次时间线。</p>
             <dl>
-              <div><dt data-en="Play as one character">按角色出题</dt><dd data-en="Answer questions about your own role or the whole story. Start with 10 questions or try a round of 30.">选自己演过的角色，或挑战全本。可以先试 10 题，再来一轮 30 题。</dd></div>
-              <div><dt data-en="Fill in the gaps">一起补全记忆</dt><dd data-en="Read the explanations, rate the difficulty and turn a detail you remember into a new question.">答完看解析，给题目标难度，也能把你记得的细节写成一道新题。</dd></div>
+              <div><dt data-en="Choose a story and a role">先选剧本，再选角色</dt><dd data-en="Each story has six roles. Try ten basic questions about Cheng Zouliu, or switch to Liu Fang for an advanced round about Zhao Wanzhou.">每个剧本有六位角色。先试「程走柳 · 基础 · 10 题」，或切到《流芳》，选赵晚舟挑战进阶题。</dd></div>
+              <div><dt data-en="See what the others knew">同一桌也有不同视角</dt><dd data-en="Pick the whole cast for a mix of perspectives. The quiz draws random questions and shuffles the four options on each one.">选「全部」就能跨角色答题。题目随机抽取，每题四个选项，重玩时选项顺序也会打乱。</dd></div>
+              <div><dt data-en="Compare notes afterwards">对着解析复盘</dt><dd data-en="Use the explanations to untangle events and relationships. For a second round, narrow the pool to basic or advanced questions.">答完看看解析，分清是记错了先后，还是漏看了人物之间的关系。下轮可以只抽基础题或进阶题。</dd></div>
             </dl>
-            <p class="note" data-en="In Chinese. Contains spoilers. Play the story first.">题目含剧透，建议体验完对应剧本再来答题。</p>
+            <p class="note" data-en="In Chinese. Spoilers ahead. Play the story first.">题目含剧透，建议玩过对应剧本再答。</p>
+            <div class="extras"><a class="small-link" href="https://jvbensha-quiz.pages.dev/liumang/" target="_blank" rel="noopener" data-en="Rogue Tales ↗">流氓叙事 ↗</a><a class="small-link" href="https://jvbensha-quiz.pages.dev/liufang/" target="_blank" rel="noopener" data-en="Liu Fang ↗">流芳 ↗</a></div>
+          </template>
+          <template class="frames">
+            <figure data-file="quiz-roles.jpg" data-square><b data-en="Rogue Tales">流氓叙事</b><figcaption data-en="Cheng Zouliu is selected for ten random basic questions. Select All to include the entire cast.">程走柳，基础难度，随机 10 题。想考整本，就把角色切回「全部」。</figcaption></figure>
+            <figure data-file="quiz-round.jpg"><b data-en="Question">四选一</b><figcaption data-en="One of the ten basic questions for Cheng Zouliu. Think about how he responds to a setback before picking from the four options.">从程走柳的基础题里随机抽出的第一题。四种回答都还没选，可以和朋友先各自猜一次。</figcaption></figure>
+            <figure data-file="quiz-choice.jpg" data-square><b data-en="Liu Fang">流芳</b><figcaption data-en="Zhao Wanzhou is selected for 30 advanced questions. Changing the story changes both the cast and the questions.">赵晚舟，进阶难度，随机 30 题。切换剧本后，角色和题库一起更换。</figcaption></figure>
           </template>
         </article>
       </section>
       <section class="collection" aria-labelledby="everyday">
         <h3 class="collection-name" id="everyday" data-en="Everyday tools">生活与工具</h3>
-        <article class="project" data-id="piano" data-kind="音乐" data-art="piano" data-alt="阳光落在海边琴房的琴键和摊开的五线谱上" data-en-data-alt="Sunlight falls across the keys and sheet music in a seaside piano room." data-feature="listen" data-label="试听钢琴" data-en-data-label="Listen" data-time="3:46">
+        <article class="project" data-id="piano" data-kind="音乐" data-cover="assets/photos/piano.jpg" data-alt="木质钢琴的琴键和谱架上摊开的乐谱" data-en-data-alt="Sheet music on the stand of a wooden piano.">
           <a class="art" href="https://yoloscope.github.io/piano-library/" data-detail aria-label="介绍钢琴谱库" data-en-aria-label="About Piano Library">
-            <img src="assets/piano.webp" alt="阳光落在海边琴房的琴键和摊开的五线谱上" data-en-alt="Sunlight falls across the keys and sheet music in a seaside piano room." loading="eager" decoding="async" width="1672" height="941">
+            <img src="assets/photos/piano.jpg" alt="木质钢琴的琴键和谱架上摊开的乐谱" data-en-alt="Sheet music on the stand of a wooden piano." loading="lazy" decoding="async" width="1680" height="960">
           </a>
           <div class="info">
-            <div class="type"><svg aria-hidden="true"><use href="#notes"/></svg><span data-en="Piano practice">钢琴跟弹</span></div>
+            <div class="type"><svg aria-hidden="true"><use href="#notes"/></svg><span data-en="Piano practice">钢琴跟弹</span><small data-en="2 songs · 3 full arrangements">2 首歌 · 3 份全曲谱</small></div>
             <h4><a href="https://yoloscope.github.io/piano-library/" data-detail data-en="Piano Library">钢琴谱库</a></h4>
-            <p class="tagline" data-en="Follow the keys as they light up, one bar at a time.">看着亮起的琴键，一小节一小节练喜欢的歌。</p>
+            <p class="tagline" data-en="Learn Another Day of Sun on white keys or try the more advanced arrangement. For a singalong, play the accompaniment to Balalaika.">《Another Day of Sun》有全曲白键版和进阶版。想边弹边唱，可以打开《巴拉莱卡》，对着歌词练伴奏。</p>
+            <p class="pitch" hidden data-en="When does the left hand come in? Follow the score, finger numbers and light-up keys through the first bar.">左手该在哪一拍落下？跟着五线谱、指法和亮起的琴键，先弹稳第一小节。</p>
             <div class="actions">
               <a class="direct" href="https://yoloscope.github.io/piano-library/" aria-label="钢琴谱库，打开谱库" data-en-aria-label="Open library · Piano Library" data-en="Open library">打开谱库<svg aria-hidden="true"><use href="#north-east"/></svg></a>
-              <a class="desc-link" href="#project/piano" data-detail aria-label="查看钢琴谱库的作品介绍" data-en-aria-label="About Piano Library" data-en="Overview">作品介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+              <a class="desc-link" href="#project/piano" data-detail aria-label="查看钢琴谱库的作品介绍" data-en-aria-label="About Piano Library" data-en="Project tour">图文介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
             </div>
           </div>
-          <template>
-            <p class="intro" data-en="When I started learning piano, I wanted to know exactly where my fingers should land next. So I put the score, fingering and a light-up keyboard on one screen.">刚学琴的时候，我最想知道下一拍该按哪个键。于是，我把乐谱、指法和亮起的琴键放在了一起。</p>
+          <template class="description">
+            <p class="intro" data-en="Put a tablet on the music stand. The score, finger numbers and keyboard move together. Press a key as the note lands. Gold is for the right hand, teal for the left.">把平板架在琴上，五线谱、指法和琴键会跟着同一拍走。金色是右手，青色是左手。音块落到琴键时就按下。</p>
             <dl>
-              <div><dt data-en="Start with two bars">先练两小节</dt><dd data-en="Listen once, slow it down and practise one hand at a time. Loop the tricky bits.">听一遍示范，放慢速度，左右手分开练，难的地方可以循环。</dd></div>
-              <div><dt data-en="Play on the white keys">从白键开始</dt><dd data-en="Try the full white-key arrangement of Another Day of Sun, or sing along to the accompaniment for Balalaika.">《Another Day of Sun》有全曲白键版。想边弹边唱，可以试试《巴拉莱卡》的伴奏。</dd></div>
+              <div><dt data-en="Start with three fingers">第一小节只用三根手指</dt><dd data-en="In the white-key version of Another Day of Sun, play F4, A4 and C5 with your right thumb, middle finger and little finger. Add F3 with your left hand on beat one.">打开《Another Day of Sun》白键版，右手用拇指、中指、小指依次弹 F4、A4、C5。弹稳后，左手第一拍加一个 F3。</dd></div>
+              <div><dt data-en="Play the same song two ways">从白键练到升调</dt><dd data-en="Both versions run for 118 bars. Move from white keys to syncopation and the shift from E-flat to E major. Slow down and loop a passage one hand at a time.">两个版本都是 118 小节。入门版全曲用白键，进阶版保留切分和从降 E 大调到 E 大调的升调。难处可以减速、分手循环。</dd></div>
+              <div><dt data-en="Sing the melody yourself">想边弹边唱</dt><dd data-en="Play Balalaika in A minor and sing the melody yourself. Follow the lyrics and chords or print a PDF to practise away from the screen.">门尼的《巴拉莱卡》编成了 A 小调伴奏。跟着歌词练和弦，旋律留给自己唱。也可以打开 PDF，离开屏幕练习。</dd></div>
             </dl>
-            <div class="extras"><button class="small-link" data-popup="guide" data-en="Practice guide">跟弹指南</button></div>
+            <div class="extras"><a class="small-link" href="https://yoloscope.github.io/piano-library/another-day-of-sun-easy.html" target="_blank" rel="noopener" data-en="White keys ↗">白键入门 ↗</a><a class="small-link" href="https://yoloscope.github.io/piano-library/another-day-of-sun.html" target="_blank" rel="noopener" data-en="Advanced solo ↗">进阶独奏 ↗</a><a class="small-link" href="https://yoloscope.github.io/piano-library/balalaika.html" target="_blank" rel="noopener" data-en="Singalong ↗">弹唱伴奏 ↗</a><button class="small-link" data-popup="guide" data-en="How to play">跟弹指南</button></div>
+          </template>
+          <template class="frames">
+            <figure data-file="piano-right.png"><b data-en="Right hand">横屏 · 右手</b><figcaption data-en="A first pass at 48 beats per minute. Play F4 with your right thumb, then follow the cues for your middle and little fingers.">白键入门版从每分钟 48 拍开始。右手拇指按下 F4，接下来轮到中指和小指。</figcaption></figure>
+            <figure data-file="piano-four.png" data-tall><b data-en="Both hands">竖屏 · 合手</b><figcaption data-en="Portrait view of a four-bar loop. The length of a block tells you how long to hold. Fingers run from 1 at the thumb to 5 at the little finger.">四小节循环的竖屏画面。长音块提示按住多久，数字 1 到 5 从拇指排到小指。</figcaption></figure>
+            <figure data-file="piano-play.jpg"><b data-en="Singalong">弹唱</b><figcaption data-en="Bar 9 of Balalaika. Play A4, C5 and E5 together with fingers 1, 3 and 5 of the right hand to sound the Am chord.">《巴拉莱卡》第 9 小节。右手 1、3、5 指同时按下 A4、C5、E5，就是谱面标的 Am 和弦。</figcaption></figure>
           </template>
         </article>
-        <article class="project" data-id="snow" data-kind="运动" data-art="snow" data-alt="穿橘红雪服的人在雪山间滑出一道弯弧" data-en-data-alt="A skier in an orange jacket carves a turn against a backdrop of snowy peaks.">
+        <article class="project" data-id="snow" data-kind="运动" data-cover="assets/photos/snow.jpg" data-alt="背着橙色背包的滑雪者穿过雪山间的斜坡" data-en-data-alt="A skier with an orange pack traverses a mountain slope.">
           <a class="art" href="https://yoloscope.github.io/slope-plus/" data-detail aria-label="介绍Slope Plus" data-en-aria-label="About Slope Plus">
-            <img src="assets/snow.webp" alt="穿橘红雪服的人在雪山间滑出一道弯弧" data-en-alt="A skier in an orange jacket carves a turn against a backdrop of snowy peaks." loading="lazy" decoding="async" width="1672" height="941">
+            <img src="assets/photos/snow.jpg" alt="背着橙色背包的滑雪者穿过雪山间的斜坡" data-en-alt="A skier with an orange pack traverses a mountain slope." loading="lazy" decoding="async" width="1680" height="960">
           </a>
           <div class="info">
-            <div class="type"><svg aria-hidden="true"><use href="#mountain"/></svg><span data-en="Ski maps">滑雪记录</span></div>
+            <div class="type"><svg aria-hidden="true"><use href="#mountain"/></svg><span data-en="Ski maps">滑雪记录</span><small data-en="Heat map · Trail progress">轨迹热力图 · 雪道探索</small></div>
             <h4><a href="https://yoloscope.github.io/slope-plus/" data-detail data-en="Slope Plus">Slope Plus</a></h4>
-            <p class="tagline" data-en="See a whole season of ski tracks on one map.">把一整个雪季的轨迹，铺回雪场的山坡上。</p>
+            <p class="tagline" data-en="Import ski tracks and filter the heat map by resort and season. Locate your regular runs, then look for trails you haven’t tried at each grade.">导入滑雪轨迹，按雪场和雪季查看热力图。点开常滑雪道找回熟悉的路线，再按难度挑一条下次想试的。</p>
+            <p class="pitch" hidden data-en="After 90 runs, which trails are still waiting? Lay your tracks over the mountain to plan the next trip.">一个雪季滑了 90 趟，还有哪些雪道没去过？把轨迹叠回地图，看看下一趟去哪儿。</p>
             <div class="actions">
               <a class="direct" href="https://yoloscope.github.io/slope-plus/" aria-label="Slope Plus，查看雪迹" data-en-aria-label="Explore map · Slope Plus" data-en="Explore map">查看雪迹<svg aria-hidden="true"><use href="#north-east"/></svg></a>
-              <a class="desc-link" href="#project/snow" data-detail aria-label="查看Slope Plus的作品介绍" data-en-aria-label="About Slope Plus" data-en="Overview">作品介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+              <a class="desc-link" href="#project/snow" data-detail aria-label="查看Slope Plus的作品介绍" data-en-aria-label="About Slope Plus" data-en="Project tour">图文介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
             </div>
           </div>
-          <template>
-            <p class="intro" data-en="Just when you think you know a mountain, the map reveals a trail you missed. Import your Slopes history to plan your next day on the snow.">总觉得自己把雪场滑遍了，地图上却还有一条没走过的岔路。把 Slopes 记录导进来，看看下次要去哪儿。</p>
+          <template class="description">
+            <p class="intro" data-en="In the Mont Tremblant sample, nine days added up to 90 runs and 156.1 km. Put them on one map and they cover just 11 of 104 trails.">在 Mont Tremblant 的示例里，9 天滑了 90 趟，累计 156.1 公里。把重复走过的路叠在一起，才发现 104 条雪道只滑过 11 条。</p>
             <dl>
-              <div><dt data-en="Retrace each run">重看滑行路线</dt><dd data-en="Filter by resort and season, spot your favourite routes on the heat map and find trails by name.">按雪场和雪季筛选，热力图标出常去的地方，点雪道名可以定位。</dd></div>
-              <div><dt data-en="Choose your next trail">下一条滑哪儿</dt><dd data-en="Compare skied and unskied runs by difficulty. See how much terrain you’ve covered and which badges you’ve earned.">按难度查看滑过和没滑过的雪道，记录探索进度和拿到的奖章。</dd></div>
+              <div><dt data-en="Map a season">把雪季放回地图</dt><dd data-en="Import a Slopes archive or GPX, KML or GeoJSON tracks. Filter by season and resort. Warmer colours mark the stretches you skied most often.">导入 Slopes 档案或 GPX、KML、GeoJSON 轨迹，按雪场与雪季筛选。颜色越暖，经过这里的次数越多。</dd></div>
+              <div><dt data-en="Find a favourite">找到那条总爱滑的道</dt><dd data-en="Choose Nansen Bas in the rankings to locate it. Toggle the trail layer to see names and routes. The difficulty chart uses downhill distance.">点常滑榜里的 Nansen Bas，地图会定位到雪道。切换雪道图，可以对照名称和走向。难度占比按下滑距离计算。</dd></div>
+              <div><dt data-en="Pick a new trail">从没走过的岔口出发</dt><dd data-en="The sample covers five green, four blue and two black trails. Expand a grade to find the ones you missed or check your next badge.">示例里滑过 5 条绿道、4 条蓝道和 2 条黑道。展开任一难度就能找出漏掉的雪道，也能看离下一枚奖章还差多少。</dd></div>
             </dl>
-            <p class="note" data-en="Try the sample data first. Your imported ski logs stay on your device.">可直接看示例。导入的个人滑雪档案留在浏览器或本机。</p>
+            <p class="note" data-en="Explore the sample first. Your imported ski logs stay on your device.">可直接浏览示例。导入的个人滑雪记录保存在本机。</p>
+          </template>
+          <template class="frames">
+            <figure data-file="snow-map.jpg"><b data-en="Heat map">滑行热力图</b><figcaption data-en="Mont Tremblant sample. Nansen Bas appears nine times and green trails account for half of all downhill distance.">Mont Tremblant 公开示例。Nansen Bas 经过 9 次，绿道占下滑距离的一半。</figcaption></figure>
+            <figure data-file="snow-explore.jpg"><b data-en="Progress">探索与奖章</b><figcaption data-en="The sample shows 10.6% coverage, three badges unlocked and ten runs left to the 100-run challenge.">雪道探索度为 10.6%，已解锁 3 枚奖章。距离「百趟挑战」还差 10 趟。</figcaption></figure>
           </template>
         </article>
-        <article class="project" data-id="nimo" data-kind="智能设备" data-art="nimo" data-alt="暮色中的窗台上，智能眼镜映着城市灯光。概念插画。" data-en-data-alt="Concept illustration of smart glasses reflecting city lights at dusk." data-feature="glimpse" data-label="查看示意" data-en-data-label="View demo">
+        <article class="project" data-id="nimo" data-kind="智能设备" data-cover="assets/photos/nimo.png" data-alt="MentraOS 收录的 Nimo 眼镜产品图，黑色镜框和透明镜腿" data-en-data-alt="Nimo glasses with a black frame and clear temples, as pictured by MentraOS.">
           <a class="art" href="#project/nimo" data-detail aria-label="介绍Nimo Companion" data-en-aria-label="About Nimo Companion">
-            <img src="assets/nimo.webp" alt="暮色中的窗台上，智能眼镜映着城市灯光。概念插画。" data-en-alt="Concept illustration of smart glasses reflecting city lights at dusk." loading="lazy" decoding="async" width="1672" height="941">
+            <img src="assets/photos/nimo.png" alt="MentraOS 收录的 Nimo 眼镜产品图，黑色镜框和透明镜腿" data-en-alt="Nimo glasses with a black frame and clear temples, as pictured by MentraOS." loading="lazy" decoding="async" width="1367" height="666">
           </a>
           <div class="info">
-            <div class="type"><svg aria-hidden="true"><use href="#glasses"/></svg><span data-en="Smart glasses">智能眼镜助手</span></div>
+            <div class="type"><svg aria-hidden="true"><use href="#glasses"/></svg><span data-en="Smart glasses">智能眼镜助手</span><small data-en="Android · 6 tools">Android · 6 项常用功能</small></div>
             <h4><a href="#project/nimo" data-detail data-en="Nimo Companion">Nimo Companion</a></h4>
-            <p class="tagline" data-en="Read a translation or the next line of a speech at a glance.">把字幕、翻译和下一句讲稿，放到抬眼就能看到的地方。</p>
+            <p class="tagline" data-en="An independent Android companion for Nimo glasses. Your phone handles speech, translation and directions. The display keeps just a few relevant lines in view.">为 Nimo 智能眼镜开发的安卓助手。手机负责听写、翻译和读取导航，眼镜只显示当下要看的几行字。</p>
+            <p class="pitch" hidden data-en="See live captions, the next turn or the next line of a speech on your glasses.">把对话变成字幕，把下一次转弯和下一句讲稿送到眼前。</p>
             <div class="actions">
-              <button class="direct js-only" data-popup="glimpse" data-en="View demo">查看示意<svg aria-hidden="true"><use href="#glasses"/></svg></button>
-              <a class="desc-link" href="#project/nimo" data-detail aria-label="查看Nimo Companion的作品介绍" data-en-aria-label="About Nimo Companion" data-en="Overview">作品介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+              <button class="direct js-only" data-screens="nimo" data-en="See screens">查看界面<svg aria-hidden="true"><use href="#expand"/></svg></button>
+              <a class="desc-link" href="#project/nimo" data-detail aria-label="查看Nimo Companion的作品介绍" data-en-aria-label="About Nimo Companion" data-en="Project tour">图文介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
             </div>
           </div>
-          <template>
-            <p class="intro" data-en="I built this independent Android app for Nimo glasses so I could keep my phone in my pocket during conversations, presentations and walks.">一款为 Nimo 智能眼镜独立开发的安卓应用。听人说话、上台分享或步行找路时，少掏几次手机。</p>
+          <template class="description">
+            <p class="intro" data-en="Checking a phone can mean missing part of a conversation or losing your place in a talk. This independent Android app sends a few timely lines to Nimo glasses.">听人说话、找路或上台发言时，低头看手机容易错过眼前的事。这个安卓助手把当下需要的几行字送到 Nimo 眼镜上。</p>
             <dl>
-              <div><dt data-en="Keep up with a conversation">听得见，也看得懂</dt><dd data-en="Read live captions and translations as the other person speaks.">把对话转成实时字幕和译文，遇到不熟悉的语言也能跟上。</dd></div>
-              <div><dt data-en="Keep your eyes up">抬头说，抬头走</dt><dd data-en="See your next line or turn in front of you. Use voice commands to switch tools.">在眼前显示讲稿或导航提示，用语音切换常用功能。</dd></div>
+              <div><dt data-en="Follow a conversation">对话时看字幕和翻译</dt><dd data-en="The phone transcribes speech as it happens, with online or offline translation. Say “OK Nimo” to wake the voice assistant and switch tools.">手机将语音转成实时字幕，翻译可选在线或离线。说「OK Nimo」唤醒语音助手，就能切换常用功能。</dd></div>
+              <div><dt data-en="Read the next turn">到路口前看下一步</dt><dd data-en="Google Maps supplies the next turn, street name and distance. The lower row shows how far is left, how long it will take and when you’ll arrive.">同步 Google Maps 的转向提示。上方看方向、路名和还有多远，下方看剩余里程、所需时间与预计到达时刻。</dd></div>
+              <div><dt data-en="Keep your place in a talk">抬头把话讲完</dt><dd data-en="Prepare a script on the phone and let the teleprompter follow your speech. The recording tool lets you export a session or review a summary.">在手机上准备好讲稿，提词器可以跟着朗读进度移动。需要回顾时，还可以使用录音、导出和总结功能。</dd></div>
             </dl>
-            <p class="note" data-en="Independent project. The interactive demo is illustrative. No installer is available.">独立开发项目，仅作功能展示，暂不提供安装包。</p>
+            <p class="note" data-en="Independent project. No installer is available. Navigation and prompter images are test outputs from the app.">独立开发，暂不提供安装包。导航和提词展示的是程序测试输出，未透过镜片拍摄。</p>
+          </template>
+          <template class="frames">
+            <figure data-file="nimo-junction.png"><b data-en="Turn">导航</b><figcaption data-en="Navigation test output. Turn right onto Front St W in 120 metres, with 2.8 km left on the sample route.">导航测试画面。示例路口提示 120 米后右转进入 Front St W，剩余 2.8 公里。</figcaption></figure>
+            <figure data-file="nimo-app.png" data-tall><b data-en="Android">安卓首页</b><figcaption data-en="Android home screen with glasses disconnected. Six tools cover captions, translation, navigation, prompting, recording and voice assistance.">安卓端首页截图。设备处于未连接状态，六个入口分别是字幕、翻译、导航、提词、录音和语音助手。</figcaption></figure>
+            <figure data-file="nimo-script.png"><b data-en="Prompter">提词</b><figcaption data-en="Prompter scroll test. The header identifies the tool. Five lines below it show how a long script wraps.">提词器的滚动测试输出。上方是功能名，下面五行留给讲稿，便于检查长句换行。</figcaption></figure>
+            <figure data-file="nimo.png" data-photo><b data-en="Glasses">眼镜</b><figcaption data-en="The Nimo product image from the MentraOS device catalogue. Clear temples connect to a black frame with a red Nimo badge.">MentraOS 设备目录中的 Nimo 产品图。黑色镜框连接透明镜腿，红色铭牌上能看到 Nimo 标识。</figcaption></figure>
           </template>
         </article>
       </section>
@@ -241,6 +284,7 @@
 </main>
 <footer class="wrap footer">
   <div>© 2026 Yoloscope</div>
+  <button class="js-only" data-popup="credits" data-en="Image credits">图片来源</button>
   <a href="#works" data-en="Back to projects">回到作品集<svg aria-hidden="true"><use href="#arrow"/></svg></a>
 </footer>
 
@@ -260,8 +304,17 @@
     <div class="spread-scroll">
       <div class="spread">
         <div class="stage-art">
-          <div id="stage-picture"></div>
-          <div class="stage-mark" id="stage-mark"></div>
+          <div class="screen-bar">
+            <div id="frame-tabs" role="group" aria-label="切换项目画面" data-en-aria-label="Choose a screen"></div>
+            <button id="frame-enlarge" aria-label="放大当前画面" data-en-aria-label="Enlarge current screen"><svg aria-hidden="true"><use href="#expand"/></svg><span data-en="Enlarge">放大</span></button>
+          </div>
+          <button id="stage-picture" aria-describedby="frame-caption">
+            <img id="stage-image" alt="">
+          </button>
+          <div class="screen-foot" aria-live="polite">
+            <b id="frame-position"></b>
+            <p id="frame-caption"></p>
+          </div>
         </div>
         <div class="stage-copy">
           <div id="show-kicker"></div>
@@ -287,7 +340,7 @@
 </dialog>
 <dialog id="about" aria-labelledby="about-title">
   <button class="circle close" data-close aria-label="关闭" data-en-aria-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
-  <img class="studio-art" src="assets/portfolio-social.jpg" alt="" width="1200" height="630" loading="lazy">
+  <img class="studio-art" src="assets/photos/piano.jpg" alt="" width="1680" height="960" loading="lazy">
   <div class="panel">
     <h2 id="about-title" data-en="About Yoloscope">关于 Yoloscope</h2>
     <p data-en="Yoloscope is my independent studio. I build things for the hobbies I love and share them with friends.">这里是我的个人工作室 Yoloscope。我喜欢把日常遇到的小问题，做成可以和朋友一起用的作品。</p>
@@ -307,24 +360,38 @@
     <div class="notice" id="copy-state" role="status"></div>
   </div>
 </dialog>
-<dialog id="glimpse" aria-labelledby="glasses-title">
+<dialog id="credits" aria-labelledby="credits-title">
   <button class="circle close" data-close aria-label="关闭" data-en-aria-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
-  <div class="lens-demo">
-    <div class="hud" aria-live="polite">
-      <div id="demo-symbol" aria-hidden="true"></div>
-      <div><strong id="demo-main"></strong><small id="demo-sub"></small></div>
-    </div>
-  </div>
   <div class="panel">
-    <div class="type"><svg aria-hidden="true"><use href="#glasses"/></svg> Nimo Companion</div>
-    <h2 id="glasses-title" data-en="What do you see in the glasses?">眼镜里能看到什么？</h2>
-    <div class="samples" role="group" aria-label="选择示意场景" data-en-aria-label="Choose a scenario">
-      <button data-sample="0" aria-pressed="true" data-en="Translate">翻译</button>
-      <button data-sample="1" aria-pressed="false" data-en="Navigate">导航</button>
-      <button data-sample="2" aria-pressed="false" data-en="Prompt">提词</button>
-    </div>
-    <p id="sample-explanation"></p>
-    <p class="note" data-en="This is an illustration. The display varies by device and settings.">画面为功能示意，实际显示取决于设备与设置。</p>
+    <h2 id="credits-title" data-en="Image credits">图片与来源</h2>
+    <p data-en="The tours use captures from five live web projects, plus an Android screenshot and two display tests from Nimo Companion. Slope Plus uses public sample data with the map credits visible.">展示页收录了五个网页的实际截图，以及 Nimo Companion 的安卓截图和显示测试输出。雪场地图使用公开示例，地图署名保留在截图中。</p>
+    <h3 data-en="Cover photography">封面摄影</h3>
+    <p data-en="These photographs illustrate the themes of the projects. Select a photographer to view the original.">以下照片用于介绍项目的主题。点击摄影师姓名可查看原图。</p>
+    <ul>
+      <li><span data-en="Rogue Tales">流氓叙事</span><a href="https://unsplash.com/photos/black-and-silver-camera-on-brown-wooden-table-Bhe2f_DauCY" target="_blank" rel="noopener">Arvid Skywalker ↗</a></li>
+      <li><span data-en="Character Match">剧本杀贴皮心测</span><a href="https://unsplash.com/photos/collection-of-ornate-venetian-masks-displayed-on-display-cxjz_vJgmhs" target="_blank" rel="noopener">Angel Balashev ↗</a></li>
+      <li><span data-en="Story Trivia">剧本杀知识问答</span><a href="https://unsplash.com/photos/old-desk-with-books-inkwell-and-papers-znh0IwsP4kU" target="_blank" rel="noopener">K. K. ↗</a></li>
+      <li><span data-en="Piano Library">钢琴谱库</span><a href="https://unsplash.com/photos/sheet-music-rests-on-a-wooden-piano-keyboard-VyHQ41BPN3s" target="_blank" rel="noopener">Joachim Schnürle ↗</a></li>
+      <li><span data-en="Slope Plus">Slope Plus</span><a href="https://unsplash.com/photos/a-skier-descends-a-snowy-mountain-slope-azWiTo56LPw" target="_blank" rel="noopener">Tim Oun ↗</a></li>
+    </ul>
+    <a class="small-link" href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash License ↗</a>
+    <h3 data-en="Glasses product image">眼镜产品图</h3>
+    <p data-en="The unmodified Nimo product image comes from the MentraOS device catalogue. Nimo Companion is an independent app.">Nimo 产品图取自 MentraOS 的设备目录，保留原图。Nimo Companion 为独立开发的应用。</p>
+    <p class="note">© 2026 Mentra Labs, Inc.</p>
+    <div class="extras"><a class="small-link" href="https://github.com/Mentra-Community/MentraOS/blob/a9ee4af07a01bc8f5a51a1dcc0715f06005e56ac/images/glasses/nimo.png" target="_blank" rel="noopener">MentraOS ↗</a><a class="small-link" href="assets/photos/MentraOS-LICENSE.txt" target="_blank" rel="noopener">Apache License 2.0 ↗</a></div>
+  </div>
+</dialog>
+<dialog id="viewer" aria-labelledby="viewer-title">
+  <div class="viewer-bar">
+    <h2 id="viewer-title"></h2>
+    <button id="zoom" aria-pressed="false" data-en="Actual size">原始尺寸</button>
+    <button class="circle close" data-close aria-label="关闭" data-en-aria-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  </div>
+  <div id="viewer-scroll"><img id="viewer-image" alt=""></div>
+  <div class="viewer-caption">
+    <button class="circle" id="frame-back" aria-label="上一张图" data-en-aria-label="Previous image"><svg aria-hidden="true"><use href="#prev"/></svg></button>
+    <div aria-live="polite"><b id="viewer-position"></b><p id="viewer-note"></p></div>
+    <button class="circle" id="frame-next" aria-label="下一张图" data-en-aria-label="Next image"><svg aria-hidden="true"><use href="#chevron"/></svg></button>
   </div>
 </dialog>
 <dialog id="guide" aria-labelledby="guide-title">
@@ -341,16 +408,9 @@
     <a class="more" href="https://yoloscope.github.io/piano-library/practice-qr.png" target="_blank" rel="noopener" data-en="Tablet QR code">平板扫码</a></div>
   </div>
 </dialog>
-<dialog id="trailer" class="cinema" aria-labelledby="film-title">
-  <div class="bar"><h2 id="film-title" data-en="Rogue Tales">流氓叙事 <small data-en="Opening film">片头短片</small></h2>
-    <button type="button" data-close aria-label="关闭" data-en-aria-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
-  </div>
-  <video playsinline controls preload="none" poster="assets/pier.webp" aria-label="《流氓叙事》片头短片，含中文字幕和音乐" data-en-aria-label="Opening film for Rogue Tales, with Chinese subtitles and music" src="assets/opening.mp4"></video>
-  <div class="bar"><a class="more" href="./story.html" data-en="Overview">作品介绍</a><a class="next" href="https://yoloscope.github.io/liumang-xushi/" data-en="Play now">进入游戏<svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
-</dialog>
 <dialog id="listen" class="music" aria-labelledby="music-title">
   <button type="button" data-close aria-label="关闭" data-en-aria-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
-  <img class="sleeve" src="assets/piano.webp" alt="" width="1672" height="941" loading="lazy">
+  <img class="sleeve" src="assets/photos/piano.jpg" alt="" width="1680" height="960" loading="lazy">
   <div class="panel">
     <div class="type"><svg aria-hidden="true"><use href="#notes"/></svg><span data-en="Solo piano">钢琴独奏</span></div>
     <h2 id="music-title">Another Day of Sun</h2>
