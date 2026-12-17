@@ -1,0 +1,13 @@
+.lang-switch{display:flex;align-items:center;gap:1px;flex:none;letter-spacing:0}
+.lang-switch button{min-width:34px;min-height:42px;justify-content:center;position:relative;color:#66736d;font:550 13px/1 system-ui,"Microsoft YaHei",sans-serif;letter-spacing:0;white-space:nowrap}
+.lang-switch i{font:400 12px/1 system-ui;color:#a4ada4}
+.lang-switch [aria-pressed=true]{color:#b63e20;font-weight:750}
+@media(hover:hover){.lang-switch button:hover{color:#b63e20}}
+@media(max-width:520px){
+  .lang-switch button{min-width:31px;font-size:12px}
+}
+@media(max-width:457px){
+  .lang-switch i,.lang-switch [aria-pressed=true]{display:none}
+  .lang-switch button{min-width:36px;font-weight:680;color:#20302a}
+  .lang-switch button::before{content:"";position:absolute;inset:7px 0;border:1px solid #c7cdc3;border-radius:8px}
+}

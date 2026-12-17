@@ -34,11 +34,27 @@ const gallery=[
   "last"
  ]
 ]
-const address='https://yoloscope.github.io/'
+const scenesEN = [
+ ['Six keepsakes at the pier', 'A watch, camera, music box, butterfly ring, ace of hearts and amaryllis on a table at dusk.'],
+ ['Old street in the rain', 'Rain falls on the canal as shop lights come on across the water.'],
+ ['Afternoon at the market', 'A woman in a floral headscarf stands in the sun beside a stall of oranges.'],
+ ['The blue butterfly', 'A blue butterfly settles among white flowers in the evening light.'],
+ ['Approaching the shore', 'From the stern, the hillside city glows on the opposite bank.']
+]
+const t = studioLanguage.text
+function localise(){
+ const code = 'assets/codes/home-' + studioLanguage.code + '.png'
+ one('.codebox img').src = code
+ one('.download').href = code
+ one('.address').textContent = studioLanguage.home
+ one('#copied').textContent = ''
+ choose(current)
+}
 let current=0,swiped=false
 function choose(index){
  current=(index+gallery.length)%gallery.length
- const [asset,title,alt,frame]=gallery[current]
+ const [asset,zhTitle,zhAlt,frame]=gallery[current]
+ const title=t(zhTitle,scenesEN[current][0]),alt=t(zhAlt,scenesEN[current][1])
  for(const el of many('.still img')){
   el.className=frame
   el.alt=alt
@@ -48,7 +64,7 @@ function choose(index){
  many('.thumb').forEach((b,i)=>b.setAttribute('aria-pressed',i===current))
  many('[data-current]').forEach(el=>el.textContent=String(current+1).padStart(2,'0'))
  one('#stillCaption').textContent=one('#sceneLabel').textContent=title
- one('#enlarge').setAttribute('aria-label','放大查看'+title)
+ one('#enlarge').setAttribute('aria-label',t('放大查看','Enlarge ')+title)
 }
 many('.thumb').forEach(el=>el.addEventListener('click',()=>choose(Number(el.dataset.id))))
 many('[data-nudge]').forEach(el=>el.addEventListener('click',()=>choose(current+Number(el.dataset.nudge))))
@@ -103,15 +119,16 @@ for(const el of many('.photo,.lightbox')){
 one('#copy').addEventListener('click',async()=>{
  const status=one('#copied')
  try{
-   await navigator.clipboard.writeText(address)
-   status.textContent='工作室网址已复制'
+   await navigator.clipboard.writeText(studioLanguage.home)
+   status.textContent=t('工作室网址已复制','Studio link copied')
  }catch{
-   one('.address').textContent=address
+   one('.address').textContent=studioLanguage.home
    const range=document.createRange()
    range.selectNodeContents(one('.address'))
    const sel=getSelection()
    sel.removeAllRanges();sel.addRange(range)
-   status.textContent='请复制上方选中的网址'
+   status.textContent=t('请复制上方选中的网址','Copy the selected link above.')
  }
 })
-choose(0)
+document.addEventListener('studio:language', localise)
+localise()

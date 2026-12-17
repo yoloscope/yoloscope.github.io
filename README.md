@@ -1,23 +1,36 @@
-# [Yoloscope 个人工作室](https://yoloscope.github.io/)
+# [Yoloscope · 个人工作室](https://yoloscope.github.io/)
 
-工作室首页收录个人项目。点击封面或标题进入项目，也可以先看片头或试听。
+[中文首页](https://yoloscope.github.io/?lang=zh) · [English](https://yoloscope.github.io/?lang=en) · [作品展示](https://yoloscope.github.io/?lang=zh#project/story) · [Presentation](https://yoloscope.github.io/?lang=en#project/story)
 
-| 项目 | 线上入口 | 仓库 |
+首页分为[剧本杀](https://yoloscope.github.io/?lang=zh#jubensha)和[生活与工具](https://yoloscope.github.io/?lang=zh#everyday)。点封面或名称看介绍，点卡片上的主按钮打开项目。作品展示支持左右键、触屏滑动、底部缩略图和 Esc 退出。在支持的设备上还可以切换全屏。
+
+| 分区 | 作品介绍 | 体验 |
 | --- | --- | --- |
-| 流氓叙事 | [游戏](https://yoloscope.github.io/liumang-xushi/) · [作品介绍和画廊](https://yoloscope.github.io/story.html) | [liumang-xushi](https://github.com/yoloscope/liumang-xushi) |
-| 钢琴谱库 | [曲目和跟弹](https://yoloscope.github.io/piano-library/) · [平板二维码](https://yoloscope.github.io/piano-library/practice-qr.png) | [piano-library](https://github.com/yoloscope/piano-library) |
+| 剧本杀 | [流氓叙事](https://yoloscope.github.io/?lang=zh#project/story) | [互动影游](https://yoloscope.github.io/liumang-xushi/) · [故事与画廊](https://yoloscope.github.io/story.html) |
+| 剧本杀 | [剧本杀贴皮心测](https://yoloscope.github.io/?lang=zh#project/masks) | [开始心测](https://yoloscope.github.io/juben-tiepi-quiz/) |
+| 剧本杀 | [剧本杀知识问答](https://yoloscope.github.io/?lang=zh#project/quiz) | [选本答题](https://jvbensha-quiz.pages.dev/) |
+| 生活与工具 | [钢琴谱库](https://yoloscope.github.io/?lang=zh#project/piano) | [分段跟弹](https://yoloscope.github.io/piano-library/) |
+| 生活与工具 | [Slope Plus](https://yoloscope.github.io/?lang=zh#project/snow) | [查看雪迹](https://yoloscope.github.io/slope-plus/) |
+| 生活与工具 | [Nimo Companion](https://yoloscope.github.io/?lang=zh#project/nimo) | 眼镜字幕、导航和提词的交互示意 |
 
-## 添加一项作品
+## 分享与语言
 
-1. 将项目发布到独立仓库或其他稳定网址。先确认新网址可以打开。
-2. 在 `assets/` 加入一张横向封面。用接近 16∶9 的画幅，重要内容尽量居中，便于平板竖屏裁切。
-3. 在 [index.html](index.html) 的 `.projects` 中复制一个 `article`，填写 `data-kind`、封面和替代文字、标题、简介、分类和链接。封面、标题、主按钮都要指向新项目。页面会自动统计数量并生成分类。
-4. 预览和指南都是可选的。没有对应内容时移除相关按钮。若需要预览，给弹窗使用独立的 `id`，并让按钮的 `data-panel` 指向该值。
-5. 用手机和平板横竖屏检查网格、列表和链接，提交到 `main` 后 GitHub Pages 从根目录发布。
+- 首页的「分享」发送工作室网址。展示页右上角的「分享介绍」发送当前作品页。点右下方二维码可放大，带朋友直接进入对应项目。仅提供介绍的作品继续指向介绍页。
+- 分享链接中的 `?lang=zh` 或 `?lang=en` 控制首次打开的语言。手动选择会保存在当前浏览器。项目打开后的语言由各自的网站决定。
+- [中文首页二维码](assets/codes/home-zh.png) · [English QR](assets/codes/home-en.png) · [通用二维码](assets/studio.png)
 
-## 文件说明
+## 新增作品
 
-- [portfolio.css](portfolio.css) 和 [portfolio.js](portfolio.js) 负责作品集的布局、筛选、预览和分享。
-- [story.html](story.html)、[studio.css](studio.css) 和 [studio.js](studio.js) 保留《流氓叙事》的作品专页、五张画面和片头。
-- [工作室二维码](assets/studio.png) 指向首页。钢琴谱库的二维码和试听音频由谱库仓库提供。增加曲目只需更新谱库。
-- 在本地预览整站时，把两个项目发布目录分别映射到 `/liumang-xushi/` 和 `/piano-library/`。线上由三个 GitHub Pages 站点共同提供，无需将子项目复制到本仓库。
+1. 将横幅插图放在 `assets/`。建议使用 16∶9 的 WebP，主体放在中间偏右，给横幅左侧标题留空间。
+2. 在 [index.html](index.html) 中相应的 `.collection` 里复制一篇 `article.project`。设置唯一的 `data-id`、分类 `data-kind` 和封面文件名 `data-art`。卡片顺序同时决定首页轮播和展示顺序。
+3. 更新标题、分类、简介、图片替代文字、链接和 `template` 中的介绍。中文保留在正文和属性中，英文放在 `data-en` 及对应的 `data-en-*` 属性里。新增分类时，在 [portfolio.js](portfolio.js) 的分类词表里补上英文。
+4. 体验入口使用公开可访问的产品网址。没有对外入口时可参考 Nimo 的示意按钮。按需设置 `data-feature` 预览弹窗，未提供预览的项目会显示作品介绍按钮。
+5. 在 `assets/codes/` 添加 `项目ID-zh.png` 和 `项目ID-en.png`，分别编码对应语言的 `#project/项目ID` 链接。有体验链接的项目再添加 `项目ID.png`。使用手机验证每个二维码。
+6. 用本地静态服务器预览。检查两个语言版本、窄屏和横屏、分类、列表、分享、直接打开介绍链接与浏览器返回。GitHub Pages 从 `main` 根目录发布，无需打包。
+
+## 文件
+
+- [portfolio.css](portfolio.css) 与 [portfolio.js](portfolio.js) 管理首页、作品展示和可选的预览。
+- [language.js](language.js) 与 [language.css](language.css) 管理两页的语言状态。
+- [story.html](story.html)、[studio.js](studio.js)、[studio.css](studio.css) 和 [gallery.css](gallery.css) 提供《流氓叙事》片头与五张画面。
+- [工作室分享封面](assets/portfolio-social.jpg) 及部分项目封面为 AI 辅助绘制的概念插画。各项目保留独立的发布方式。

@@ -3,164 +3,361 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>Yoloscope · 个人工作室</title>
-  <meta name="description" content="Yoloscope 个人工作室的作品集。走进互动影游《流氓叙事》，或打开钢琴谱库，从喜欢的几小节开始练琴。">
-  <meta name="theme-color" content="#f9f7f1">
+  <title data-en="Yoloscope · Independent Studio">Yoloscope · 个人工作室</title>
+  <meta name="description" content="Yoloscope 个人作品集。玩互动影游《流氓叙事》，测试适合你的角色，和朋友挑战剧情问答。也可以跟着琴键练琴，探索滑雪地图，看看智能眼镜能做什么。" data-en-content="An independent studio for interactive stories, piano practice, ski maps and smart glasses. Explore six personal projects by Yoloscope.">
+  <meta name="theme-color" content="#f9f8f4">
   <link rel="canonical" href="https://yoloscope.github.io/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://yoloscope.github.io/?lang=zh">
+  <link rel="alternate" hreflang="en" href="https://yoloscope.github.io/?lang=en">
   <link rel="icon" href="assets/lens.svg" type="image/svg+xml">
   <meta property="og:site_name" content="Yoloscope">
-  <meta property="og:title" content="Yoloscope · 个人工作室">
+  <meta property="og:title" content="Yoloscope · 工作室作品集 / Studio Portfolio">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
-  <meta property="og:description" content="在这里玩一段故事，或是弹一首喜欢的歌。">
+  <meta property="og:description" content="剧本杀、钢琴、滑雪和智能眼镜。Explore story games, piano practice, ski maps and smart glasses.">
   <meta property="og:url" content="https://yoloscope.github.io/">
-  <meta property="og:image" content="https://yoloscope.github.io/assets/studio-cover.png">
+  <meta property="og:image" content="https://yoloscope.github.io/assets/portfolio-social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta property="og:image:alt" content="Yoloscope 个人工作室">
-  <link rel="stylesheet" href="portfolio.css">
-  <script src="portfolio.js" defer></script>
-  <noscript><style>[data-panel]{display:none}</style></noscript>
+  <meta property="og:image:alt" content="Yoloscope · 雪山湖畔的琴房，桌上有相机、面具、放大镜与眼镜">
+  <link rel="preload" as="image" href="assets/pier.webp" fetchpriority="high">
+  <link rel="stylesheet" href="language.css?v=5">
+  <link rel="stylesheet" href="portfolio.css?v=5">
+  <script defer src="language.js?v=5"></script>
+  <script defer src="portfolio.js?v=5"></script>
+  <noscript><style>.js-only,.hero,header nav,.tools,.desc-link{display:none!important}.fallback{display:block!important}</style></noscript>
 </head>
 <body>
-<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <symbol id="share-icon" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="5.5" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.1 10.5 7.3-4.1m-7.3 7.1 7.3 4.1"/></symbol>
-    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
-    <symbol id="north-east" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
-    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.1c0-1.2 1.3-1.9 2.2-1.3l12 7.9a1.55 1.55 0 0 1 0 2.6l-12 7.9A1.44 1.44 0 0 1 6 20z"/></symbol>
-    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
-    <symbol id="game" viewBox="0 0 24 24"><path d="M8 5.5h8c3.2 0 4.2 2.4 5.1 6.4l.85 4.15a2.5 2.5 0 0 1-4.25 2.24L15 15.5H9l-2.7 2.8a2.5 2.5 0 0 1-4.25-2.25l.85-4.15C3.8 7.9 4.8 5.5 8 5.5Z"/><path d="M6 10.7h4m-2-2v4m7-1.25v.1m2.4-2v.1"/></symbol>
-    <symbol id="music" viewBox="0 0 24 24"><path d="M9 17V6l11-3v11m-11-4 11-3"/><ellipse cx="5.9" cy="17.9" rx="3.1" ry="2.5"/><ellipse cx="16.9" cy="14.9" rx="3.1" ry="2.5"/></symbol>
-    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></symbol>
-    <symbol id="list" viewBox="0 0 24 24"><path d="M4 5h1m4 0h11M4 12h1m4 0h11M4 19h1m4 0h11"/></symbol>
-    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
-    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M4.5 16H4a1.5 1.5 0 0 1-1.5-1.5V5A2.5 2.5 0 0 1 5 2.5h9.5A1.5 1.5 0 0 1 16 4v.5"/></symbol>
+        <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+        <symbol id="north-east" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+        <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.1c0-1.2 1.3-1.9 2.2-1.3l12 7.9a1.55 1.55 0 0 1 0 2.6l-12 7.9A1.44 1.44 0 0 1 6 20z"/></symbol>
+        <symbol id="notes" viewBox="0 0 24 24"><path d="M9 17V6l11-3v11m-11-4 11-3"/><ellipse cx="5.9" cy="17.9" rx="3.1" ry="2.5"/><ellipse cx="16.9" cy="14.9" rx="3.1" ry="2.5"/></symbol>
+        <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></symbol>
+        <symbol id="list" viewBox="0 0 24 24"><path d="M4 5h1m4 0h11M4 12h1m4 0h11M4 19h1m4 0h11"/></symbol>
+        <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+        <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M4.5 16H4a1.5 1.5 0 0 1-1.5-1.5V5A2.5 2.5 0 0 1 5 2.5h9.5A1.5 1.5 0 0 1 16 4v.5"/></symbol>
+    <symbol id="film" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M7 5v14M17 5v14M2.5 10H7m10 0h4.5m-19 4H7m10 0h4.5M7 12h10"/></symbol>
+    <symbol id="mask" viewBox="0 0 24 24"><path d="M2 7.5c4-1.5 7-.9 10 .6 3-1.5 6-2.1 10-.6-.2 6.5-2.3 10-6.1 10-2.2 0-2.6-2.4-3.9-2.4s-1.7 2.4-3.9 2.4C4.3 17.5 2.2 14 2 7.5Z"/><path d="M6 11c.8 1.5 2.1 1.9 3 1m9-1c-.8 1.5-2.1 1.9-3 1"/></symbol>
+    <symbol id="glasses" viewBox="0 0 24 24"><path d="m2.2 12 1.7-6.4a2 2 0 0 1 2.6-1.4M21.8 12l-1.7-6.4a2 2 0 0 0-2.6-1.4M10 13c1-1.4 3-1.4 4 0"/><rect x="2" y="10" width="8" height="8" rx="3"/><rect x="14" y="10" width="8" height="8" rx="3"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.2" cy="10.2" r="7.1"/><path d="m15.2 15.2 5.7 5.7M8 9.4A2.25 2.25 0 0 1 12.4 9c0 1.7-2.3 1.5-2.3 3m0 1.8h.01"/></symbol>
+    <symbol id="mountain" viewBox="0 0 24 24"><path d="M2 19 10 4l4 7 2.8-4.4L22 19ZM6.4 11l2.1 1.4L11 10l2.2 1.7L14 11"/></symbol>
+    <symbol id="show" viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="14" rx="2"/><path d="M12 17.5V21m-4 0h8M10 7.5l5 3-5 3z"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="qr" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h2v3h-2m6-3h1v2m-7 5h3m1-3h3v3M6.5 6.5h.1m10.9 0h.1m-11 11h.1"/></symbol>
+    <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M8 20H4v-4m12 4h4v-4"/></symbol>
+    <symbol id="shrink" viewBox="0 0 24 24"><path d="M4 8h4V4m12 4h-4V4M4 16h4v4m12-4h-4v4"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-4 5 5 5-5m-14 5v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="left" viewBox="0 0 24 24"><path d="M20 12H4m7 7-7-7 7-7"/></symbol>
   </defs>
 </svg>
 <header class="wrap topbar">
-  <a class="brand" href="./" aria-label="Yoloscope 首页"><img src="assets/lens.svg" width="40" height="40" alt="">Yoloscope</a>
-  <nav aria-label="工作室">
-    <button type="button" data-panel="about">关于工作室</button>
-    <span class="divider"></span>
-    <button type="button" data-panel="share"><svg aria-hidden="true"><use href="#share-icon"/></svg>分享</button>
+  <h1><a class="brand" href="./" aria-label="Yoloscope 个人工作室首页" data-en-aria-label="Yoloscope home"><img src="assets/lens.svg" alt="" width="40" height="40">Yoloscope</a></h1>
+  <nav aria-label="工作室" data-en-aria-label="Studio">
+    <button data-popup="about" class="about-btn" aria-label="关于工作室" data-en-aria-label="About the studio" data-en="About">关于<span data-en="">工作室</span></button>
+    <button data-popup="share" class="share-btn" aria-label="分享工作室" data-en-aria-label="Share the studio"><svg aria-hidden="true"><use href="#share-icon"/></svg><span data-en="Share">分享</span></button>
+    <div class="lang-switch" role="group" aria-label="语言" data-en-aria-label="Language">
+      <button type="button" lang="zh-Hans" data-lang="zh" aria-pressed="true" aria-label="切换到中文">中文</button><i aria-hidden="true">/</i><button type="button" lang="en" data-lang="en" aria-pressed="false" aria-label="Switch to English">EN</button>
+    </div>
+    <button class="pill display-btn" id="present" aria-label="进入作品展示模式" data-en-aria-label="Present projects"><svg aria-hidden="true"><use href="#show"/></svg><span data-en="Present">展示<span class="long" data-en="">模式</span></span></button>
   </nav>
 </header>
 <main class="wrap">
-  <section aria-labelledby="heading">
+  <section class="hero" aria-label="作品轮播" data-en-aria-label="Featured projects" aria-roledescription="轮播" data-en-aria-roledescription="carousel" tabindex="0">
+    <div class="scene" id="scene"></div>
+    <div class="hero-copy" id="hero-copy"></div>
+    <div class="hero-nav">
+      <div class="progress" id="progress" aria-label="选择推荐作品" data-en-aria-label="Choose featured project"></div>
+      <div class="step">
+        <span class="number" aria-hidden="true"><b id="slide-index">01</b><i>/</i><span class="total"></span></span>
+        <button class="circle" id="hero-back" aria-label="上一件作品" data-en-aria-label="Previous project"><svg aria-hidden="true"><use href="#prev"/></svg></button>
+        <button class="circle" id="hero-next" aria-label="下一件作品" data-en-aria-label="Next project"><svg aria-hidden="true"><use href="#chevron"/></svg></button>
+      </div>
+    </div>
+    <p role="status" class="sr" id="hero-voice"></p>
+  </section>
+  <section aria-labelledby="heading" id="works">
     <div class="catalog-bar">
-      <h1 id="heading">作品集<svg class="spark" viewBox="0 0 42 38" aria-hidden="true"><path d="M5 18Q9 7 10 4M14 23Q23 15 29 11M21 31Q32 28 38 28"/></svg></h1>
-      <div class="tools" hidden>
-        <div class="filters" role="group" aria-label="按类别筛选"></div>
+      <h2 id="heading" data-en="Projects">作品集<svg class="spark" viewBox="0 0 42 38" aria-hidden="true"><path d="M5 18Q9 7 10 4M14 23Q23 15 29 11M21 31Q32 28 38 28"/></svg></h2>
+      <div class="tools">
+        <div class="filters" role="group" aria-label="按类别筛选" data-en-aria-label="Filter projects by category"></div>
         <span class="divider"></span>
-        <div class="modes" role="group" aria-label="显示方式">
-          <button type="button" aria-label="网格视图" title="网格视图" data-mode="grid" aria-pressed="true"><svg aria-hidden="true"><use href="#grid"/></svg></button>
-          <button type="button" aria-label="列表视图" title="列表视图" data-mode="list" aria-pressed="false"><svg aria-hidden="true"><use href="#list"/></svg></button>
+        <div class="modes" role="group" aria-label="显示方式" data-en-aria-label="Layout">
+          <button aria-label="网格视图" data-en-aria-label="Grid view" title="网格视图" data-en-title="Grid view" data-mode="grid" aria-pressed="true"><svg aria-hidden="true"><use href="#grid"/></svg></button>
+          <button aria-label="列表视图" data-en-aria-label="List view" title="列表视图" data-en-title="List view" data-mode="list" aria-pressed="false"><svg aria-hidden="true"><use href="#list"/></svg></button>
         </div>
       </div>
     </div>
     <p class="sr" id="result" role="status"></p>
-    <!-- Add a project as one article. Categories and counters are read from the articles. -->
+    <!-- Each article supplies a card, a cover slide and the corresponding presentation. -->
     <div class="projects" data-view="grid">
-      <article class="project" data-kind="游戏">
-        <div class="artwork">
-          <a class="cover" href="./liumang-xushi/" aria-label="进入游戏《流氓叙事》">
-            <img src="assets/pier.webp" width="1672" height="941" alt="渡口的暮色里，桌上放着相机、八音盒和一张红桃 A。" fetchpriority="high">
+      <section class="collection" aria-labelledby="jubensha">
+        <h3 class="collection-name" id="jubensha" data-en="Jubensha · Story games">剧本杀</h3>
+        <article class="project" data-id="story" data-kind="剧本杀" data-art="pier" data-alt="雨中的渡口，旧相机与八音盒映着落日的金光" data-en-data-alt="A camera and a music box catch the last light at a rainy ferry landing." data-feature="trailer" data-label="观看片头" data-en-data-label="Watch intro" data-time="0:58">
+          <a class="art" href="https://yoloscope.github.io/liumang-xushi/" data-detail aria-label="介绍流氓叙事" data-en-aria-label="About Rogue Tales">
+            <img src="assets/canal.webp" alt="雨夜的老街，路灯照亮电车与行人" data-en-alt="A tram passes pedestrians on a lamplit street in the rain." loading="eager" decoding="async" width="1254" height="1254">
           </a>
-          <button type="button" class="preview" data-panel="trailer" aria-label="观看《流氓叙事》片头，58 秒">
-            <svg aria-hidden="true"><use href="#play"/></svg>观看片头<time datetime="PT58S">0:58</time>
-          </button>
-        </div>
-        <div class="details">
-          <div class="type"><svg aria-hidden="true"><use href="#game"/></svg>互动影游</div>
-          <h2><a href="./liumang-xushi/">流氓叙事</a></h2>
-          <p>六个人，记得同一场雨。你想先听谁讲？</p>
-          <div class="actions">
-            <a class="launch" href="./liumang-xushi/">进入游戏<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-            <a class="more" href="./story.html">作品介绍</a>
+          <div class="info">
+            <div class="type"><svg aria-hidden="true"><use href="#film"/></svg><span data-en="Interactive film">互动影游</span></div>
+            <h4><a href="https://yoloscope.github.io/liumang-xushi/" data-detail data-en="Rogue Tales">流氓叙事</a></h4>
+            <p class="tagline" data-en="Six people remember the same rain. Whose story will you hear first?">六个人，记得同一场雨。你想先听谁讲？</p>
+            <div class="actions">
+              <a class="direct" href="https://yoloscope.github.io/liumang-xushi/" aria-label="流氓叙事，进入游戏" data-en-aria-label="Play now · Rogue Tales" data-en="Play now">进入游戏<svg aria-hidden="true"><use href="#north-east"/></svg></a>
+              <a class="desc-link" href="#project/story" data-detail aria-label="查看流氓叙事的作品介绍" data-en-aria-label="About Rogue Tales" data-en="Overview">作品介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            </div>
           </div>
-        </div>
-      </article>
-      <article class="project" data-kind="音乐">
-        <div class="artwork">
-          <a class="cover" href="./piano-library/" aria-label="打开钢琴谱库">
-            <img src="assets/piano.webp" width="1672" height="941" alt="清晨的光落在海边琴房的琴键和摊开的乐谱上。" fetchpriority="high">
+          <template>
+            <p class="intro" data-en="Why would anyone try to board a ferry with the ace of hearts? Pick one of six keepsakes on the pier and follow its owner from Guangfu to Breno.">一张红桃 A，为什么会被当作船票？从渡口的六件旧物中挑一件，走进它的主人在广府与布雷诺的往事。</p>
+            <dl>
+              <div><dt data-en="Six lives, seven paths">六个人，七条路</dt><dd data-en="Start again as someone else to see what you missed the first time.">换一个角色重新出发，才会看见上一次错过的片段。</dd></div>
+              <div><dt data-en="A second chance">可以回头的决定</dt><dd data-en="Revisit a turning point in the story and try a different choice.">在「回看」里回到分岔口，试着做一次不同的选择。</dd></div>
+            </dl>
+            <p class="note" data-en="In Chinese. Themes of war and trauma. Recommended for adults.">包含战争、创伤等情节，建议成年玩家体验。</p>
+            <div class="extras"><a class="small-link" href="./story.html" data-en="Story &amp; gallery ↗">故事与画廊 ↗</a></div>
+          </template>
+        </article>
+        <article class="project" data-id="masks" data-kind="剧本杀" data-art="masks" data-alt="绛红幕布上，一白一青两副金边面具" data-en-data-alt="Two gold-edged masks rest on a crimson theatre curtain.">
+          <a class="art" href="https://yoloscope.github.io/juben-tiepi-quiz/" data-detail aria-label="介绍剧本杀贴皮心测" data-en-aria-label="About Character Match">
+            <img src="assets/masks.webp" alt="绛红幕布上，一白一青两副金边面具" data-en-alt="Two gold-edged masks rest on a crimson theatre curtain." loading="eager" decoding="async" width="1672" height="941">
           </a>
-          <button type="button" class="preview" data-panel="listen" aria-label="试听 Another Day of Sun 钢琴示范">
-            <svg aria-hidden="true"><use href="#play"/></svg>试听钢琴<time datetime="PT3M46S">3:46</time>
-          </button>
-        </div>
-        <div class="details">
-          <div class="type"><svg aria-hidden="true"><use href="#music"/></svg>音乐工具</div>
-          <h2><a href="./piano-library/">钢琴谱库</a></h2>
-          <p>跟着五线谱和亮起的琴键，从喜欢的几小节开始练。</p>
-          <div class="actions">
-            <a class="launch" href="./piano-library/">打开谱库<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-            <button type="button" class="more" data-panel="guide">跟弹指南</button>
+          <div class="info">
+            <div class="type"><svg aria-hidden="true"><use href="#mask"/></svg><span data-en="Role-playing quiz">角色匹配</span></div>
+            <h4><a href="https://yoloscope.github.io/juben-tiepi-quiz/" data-detail data-en="Character Match">剧本杀贴皮心测</a></h4>
+            <p class="tagline" data-en="Which character would feel like a version of you?">如果故事里有一个人很像你，会是谁？</p>
+            <div class="actions">
+              <a class="direct" href="https://yoloscope.github.io/juben-tiepi-quiz/" aria-label="剧本杀贴皮心测，开始心测" data-en-aria-label="Find my match · Character Match" data-en="Find my match">开始心测<svg aria-hidden="true"><use href="#north-east"/></svg></a>
+              <a class="desc-link" href="#project/masks" data-detail aria-label="查看剧本杀贴皮心测的作品介绍" data-en-aria-label="About Character Match" data-en="Overview">作品介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            </div>
           </div>
-        </div>
-      </article>
+          <template>
+            <p class="intro" data-en="Choosing a role for a mystery game? Follow your instincts through six acts to find a character whose choices feel familiar.">选角时，哪一段人生会让你觉得「这就是我」？在六幕故事里凭直觉做选择，找找与你最合拍的角色。</p>
+            <dl>
+              <div><dt data-en="Pick your pace">从一个选择开始</dt><dd data-en="Take the 30-question quiz, or settle in for the 40- or 50-question version.">可以先做 30 题快速版，也可以用 40 或 50 题慢慢想。</dd></div>
+              <div><dt data-en="Compare your matches">看看相似在哪里</dt><dd data-en="See what you have in common with your top two characters, then rate the fit.">对照最贴合的角色和第二人选，再给这次匹配打个分。</dd></div>
+            </dl>
+            <p class="note" data-en="A quiz in Chinese for players choosing a role, just for fun.">这是给剧本杀玩家的娱乐测试，结果供选角参考。</p>
+          </template>
+        </article>
+        <article class="project" data-id="quiz" data-kind="剧本杀" data-art="quiz" data-alt="绿色台灯下，铜质放大镜照出档案上的指纹" data-en-data-alt="A brass magnifying glass reveals a fingerprint beneath a green desk lamp.">
+          <a class="art" href="https://jvbensha-quiz.pages.dev/" data-detail aria-label="介绍剧本杀知识问答" data-en-aria-label="About Story Trivia">
+            <img src="assets/quiz.webp" alt="绿色台灯下，铜质放大镜照出档案上的指纹" data-en-alt="A brass magnifying glass reveals a fingerprint beneath a green desk lamp." loading="lazy" decoding="async" width="1672" height="941">
+          </a>
+          <div class="info">
+            <div class="type"><svg aria-hidden="true"><use href="#search"/></svg><span data-en="Mystery games">剧情问答</span></div>
+            <h4><a href="https://jvbensha-quiz.pages.dev/" data-detail data-en="Story Trivia">剧本杀知识问答</a></h4>
+            <p class="tagline" data-en="The game is over. How much of the story do you remember?">散场之后，试试还记得多少角色和剧情细节。</p>
+            <div class="actions">
+              <a class="direct" href="https://jvbensha-quiz.pages.dev/" aria-label="剧本杀知识问答，选本答题" data-en-aria-label="Take the quiz · Story Trivia" data-en="Take the quiz">选本答题<svg aria-hidden="true"><use href="#north-east"/></svg></a>
+              <a class="desc-link" href="#project/quiz" data-detail aria-label="查看剧本杀知识问答的作品介绍" data-en-aria-label="About Story Trivia" data-en="Overview">作品介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <p class="intro" data-en="Play a round with your original cast and compare the details each of you caught. Choose from two stories, Rogue Tales and Liu Fang.">和同车的朋友各答一轮，看看谁还记得那些当时一闪而过的细节。题库收录《流氓叙事》和《流芳》。</p>
+            <dl>
+              <div><dt data-en="Play as one character">按角色出题</dt><dd data-en="Answer questions about your own role or the whole story. Start with 10 questions or try a round of 30.">选自己演过的角色，或挑战全本。可以先试 10 题，再来一轮 30 题。</dd></div>
+              <div><dt data-en="Fill in the gaps">一起补全记忆</dt><dd data-en="Read the explanations, rate the difficulty and turn a detail you remember into a new question.">答完看解析，给题目标难度，也能把你记得的细节写成一道新题。</dd></div>
+            </dl>
+            <p class="note" data-en="In Chinese. Contains spoilers. Play the story first.">题目含剧透，建议体验完对应剧本再来答题。</p>
+          </template>
+        </article>
+      </section>
+      <section class="collection" aria-labelledby="everyday">
+        <h3 class="collection-name" id="everyday" data-en="Everyday tools">生活与工具</h3>
+        <article class="project" data-id="piano" data-kind="音乐" data-art="piano" data-alt="阳光落在海边琴房的琴键和摊开的五线谱上" data-en-data-alt="Sunlight falls across the keys and sheet music in a seaside piano room." data-feature="listen" data-label="试听钢琴" data-en-data-label="Listen" data-time="3:46">
+          <a class="art" href="https://yoloscope.github.io/piano-library/" data-detail aria-label="介绍钢琴谱库" data-en-aria-label="About Piano Library">
+            <img src="assets/piano.webp" alt="阳光落在海边琴房的琴键和摊开的五线谱上" data-en-alt="Sunlight falls across the keys and sheet music in a seaside piano room." loading="eager" decoding="async" width="1672" height="941">
+          </a>
+          <div class="info">
+            <div class="type"><svg aria-hidden="true"><use href="#notes"/></svg><span data-en="Piano practice">钢琴跟弹</span></div>
+            <h4><a href="https://yoloscope.github.io/piano-library/" data-detail data-en="Piano Library">钢琴谱库</a></h4>
+            <p class="tagline" data-en="Follow the keys as they light up, one bar at a time.">看着亮起的琴键，一小节一小节练喜欢的歌。</p>
+            <div class="actions">
+              <a class="direct" href="https://yoloscope.github.io/piano-library/" aria-label="钢琴谱库，打开谱库" data-en-aria-label="Open library · Piano Library" data-en="Open library">打开谱库<svg aria-hidden="true"><use href="#north-east"/></svg></a>
+              <a class="desc-link" href="#project/piano" data-detail aria-label="查看钢琴谱库的作品介绍" data-en-aria-label="About Piano Library" data-en="Overview">作品介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <p class="intro" data-en="When I started learning piano, I wanted to know exactly where my fingers should land next. So I put the score, fingering and a light-up keyboard on one screen.">刚学琴的时候，我最想知道下一拍该按哪个键。于是，我把乐谱、指法和亮起的琴键放在了一起。</p>
+            <dl>
+              <div><dt data-en="Start with two bars">先练两小节</dt><dd data-en="Listen once, slow it down and practise one hand at a time. Loop the tricky bits.">听一遍示范，放慢速度，左右手分开练，难的地方可以循环。</dd></div>
+              <div><dt data-en="Play on the white keys">从白键开始</dt><dd data-en="Try the full white-key arrangement of Another Day of Sun, or sing along to the accompaniment for Balalaika.">《Another Day of Sun》有全曲白键版。想边弹边唱，可以试试《巴拉莱卡》的伴奏。</dd></div>
+            </dl>
+            <div class="extras"><button class="small-link" data-popup="guide" data-en="Practice guide">跟弹指南</button></div>
+          </template>
+        </article>
+        <article class="project" data-id="snow" data-kind="运动" data-art="snow" data-alt="穿橘红雪服的人在雪山间滑出一道弯弧" data-en-data-alt="A skier in an orange jacket carves a turn against a backdrop of snowy peaks.">
+          <a class="art" href="https://yoloscope.github.io/slope-plus/" data-detail aria-label="介绍Slope Plus" data-en-aria-label="About Slope Plus">
+            <img src="assets/snow.webp" alt="穿橘红雪服的人在雪山间滑出一道弯弧" data-en-alt="A skier in an orange jacket carves a turn against a backdrop of snowy peaks." loading="lazy" decoding="async" width="1672" height="941">
+          </a>
+          <div class="info">
+            <div class="type"><svg aria-hidden="true"><use href="#mountain"/></svg><span data-en="Ski maps">滑雪记录</span></div>
+            <h4><a href="https://yoloscope.github.io/slope-plus/" data-detail data-en="Slope Plus">Slope Plus</a></h4>
+            <p class="tagline" data-en="See a whole season of ski tracks on one map.">把一整个雪季的轨迹，铺回雪场的山坡上。</p>
+            <div class="actions">
+              <a class="direct" href="https://yoloscope.github.io/slope-plus/" aria-label="Slope Plus，查看雪迹" data-en-aria-label="Explore map · Slope Plus" data-en="Explore map">查看雪迹<svg aria-hidden="true"><use href="#north-east"/></svg></a>
+              <a class="desc-link" href="#project/snow" data-detail aria-label="查看Slope Plus的作品介绍" data-en-aria-label="About Slope Plus" data-en="Overview">作品介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <p class="intro" data-en="Just when you think you know a mountain, the map reveals a trail you missed. Import your Slopes history to plan your next day on the snow.">总觉得自己把雪场滑遍了，地图上却还有一条没走过的岔路。把 Slopes 记录导进来，看看下次要去哪儿。</p>
+            <dl>
+              <div><dt data-en="Retrace each run">重看滑行路线</dt><dd data-en="Filter by resort and season, spot your favourite routes on the heat map and find trails by name.">按雪场和雪季筛选，热力图标出常去的地方，点雪道名可以定位。</dd></div>
+              <div><dt data-en="Choose your next trail">下一条滑哪儿</dt><dd data-en="Compare skied and unskied runs by difficulty. See how much terrain you’ve covered and which badges you’ve earned.">按难度查看滑过和没滑过的雪道，记录探索进度和拿到的奖章。</dd></div>
+            </dl>
+            <p class="note" data-en="Try the sample data first. Your imported ski logs stay on your device.">可直接看示例。导入的个人滑雪档案留在浏览器或本机。</p>
+          </template>
+        </article>
+        <article class="project" data-id="nimo" data-kind="智能设备" data-art="nimo" data-alt="暮色中的窗台上，智能眼镜映着城市灯光。概念插画。" data-en-data-alt="Concept illustration of smart glasses reflecting city lights at dusk." data-feature="glimpse" data-label="查看示意" data-en-data-label="View demo">
+          <a class="art" href="#project/nimo" data-detail aria-label="介绍Nimo Companion" data-en-aria-label="About Nimo Companion">
+            <img src="assets/nimo.webp" alt="暮色中的窗台上，智能眼镜映着城市灯光。概念插画。" data-en-alt="Concept illustration of smart glasses reflecting city lights at dusk." loading="lazy" decoding="async" width="1672" height="941">
+          </a>
+          <div class="info">
+            <div class="type"><svg aria-hidden="true"><use href="#glasses"/></svg><span data-en="Smart glasses">智能眼镜助手</span></div>
+            <h4><a href="#project/nimo" data-detail data-en="Nimo Companion">Nimo Companion</a></h4>
+            <p class="tagline" data-en="Read a translation or the next line of a speech at a glance.">把字幕、翻译和下一句讲稿，放到抬眼就能看到的地方。</p>
+            <div class="actions">
+              <button class="direct js-only" data-popup="glimpse" data-en="View demo">查看示意<svg aria-hidden="true"><use href="#glasses"/></svg></button>
+              <a class="desc-link" href="#project/nimo" data-detail aria-label="查看Nimo Companion的作品介绍" data-en-aria-label="About Nimo Companion" data-en="Overview">作品介绍<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <p class="intro" data-en="I built this independent Android app for Nimo glasses so I could keep my phone in my pocket during conversations, presentations and walks.">一款为 Nimo 智能眼镜独立开发的安卓应用。听人说话、上台分享或步行找路时，少掏几次手机。</p>
+            <dl>
+              <div><dt data-en="Keep up with a conversation">听得见，也看得懂</dt><dd data-en="Read live captions and translations as the other person speaks.">把对话转成实时字幕和译文，遇到不熟悉的语言也能跟上。</dd></div>
+              <div><dt data-en="Keep your eyes up">抬头说，抬头走</dt><dd data-en="See your next line or turn in front of you. Use voice commands to switch tools.">在眼前显示讲稿或导航提示，用语音切换常用功能。</dd></div>
+            </dl>
+            <p class="note" data-en="Independent project. The interactive demo is illustrative. No installer is available.">独立开发项目，仅作功能展示，暂不提供安装包。</p>
+          </template>
+        </article>
+      </section>
     </div>
+    <noscript><p class="fallback">Nimo Companion 是为 Nimo 智能眼镜独立开发的安卓应用，支持实时字幕、翻译和提词，仅作介绍。开启 JavaScript 可以逐件浏览作品介绍。</p></noscript>
   </section>
 </main>
-<footer class="wrap lower">
-  <span>© 2026 Yoloscope</span>
-  <a href="https://github.com/yoloscope" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true"><use href="#north-east"/></svg></a>
+<footer class="wrap footer">
+  <div>© 2026 Yoloscope</div>
+  <a href="#works" data-en="Back to projects">回到作品集<svg aria-hidden="true"><use href="#arrow"/></svg></a>
 </footer>
+
+<dialog id="stage" aria-labelledby="show-title">
+  <div class="stage-frame">
+    <div class="stage-header">
+      <div class="brand"><img src="assets/lens.svg" alt="" width="32" height="32">Yoloscope</div>
+      <div class="window-actions">
+        <button id="share-item" aria-label="分享当前作品介绍" data-en-aria-label="Share this overview"><svg aria-hidden="true"><use href="#share-icon"/></svg><span data-en="Share overview">分享介绍</span></button>
+        <div class="lang-switch" role="group" aria-label="语言" data-en-aria-label="Language">
+          <button type="button" lang="zh-Hans" data-lang="zh" aria-pressed="true" aria-label="切换到中文">中文</button><i aria-hidden="true">/</i><button type="button" lang="en" data-lang="en" aria-pressed="false" aria-label="Switch to English">EN</button>
+        </div>
+        <button class="circle" id="expand-show" aria-label="全屏展示" data-en-aria-label="Full screen" hidden><svg aria-hidden="true"><use href="#expand"/></svg></button>
+        <button class="circle" data-close aria-label="退出作品展示" data-en-aria-label="Close presentation"><svg aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+    </div>
+    <div class="spread-scroll">
+      <div class="spread">
+        <div class="stage-art">
+          <div id="stage-picture"></div>
+          <div class="stage-mark" id="stage-mark"></div>
+        </div>
+        <div class="stage-copy">
+          <div id="show-kicker"></div>
+          <h2 id="show-title" aria-live="polite"></h2>
+          <div id="show-text"></div>
+          <div class="stage-call">
+            <div id="show-links"></div>
+            <button class="scan" id="stage-qr" title="放大二维码" data-en-title="Enlarge QR code">
+              <img id="code" alt="" width="120" height="120">
+              <span id="code-caption" data-en="Scan to try">扫码体验</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="stage-nav">
+      <button class="turn" id="back" aria-label="上一件展示作品" data-en-aria-label="Previous project"><svg aria-hidden="true"><use href="#left"/></svg><span data-en="Previous">上一件</span></button>
+      <div id="thumbnails" aria-label="切换展示作品" data-en-aria-label="Choose project"></div>
+      <div class="stage-number"><span id="show-number"></span><i>/</i><span class="total"></span></div>
+      <button class="turn" id="next" aria-label="下一件展示作品" data-en-aria-label="Next project"><span data-en="Next">下一件</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </div>
+</dialog>
 <dialog id="about" aria-labelledby="about-title">
-  <button type="button" data-close aria-label="关闭"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <button class="circle close" data-close aria-label="关闭" data-en-aria-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <img class="studio-art" src="assets/portfolio-social.jpg" alt="" width="1200" height="630" loading="lazy">
   <div class="panel">
-    <img src="assets/lens.svg" width="44" height="44" alt="">
-    <h2 id="about-title">关于 Yoloscope</h2>
-    <p>这是我的个人工作室。Yoloscope 的名字来自 YOLO 和「镜头」。</p>
-    <p>《流氓叙事》让你从六个人的视角走过同一场雨。钢琴谱库源自我学琴时的一个愿望，想一边听，一边看清下一拍该按哪个键。</p>
-    <p>以后的新作品，也会收在这里。</p>
-    <button type="button" class="launch" data-close>回到作品集<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    <h2 id="about-title" data-en="About Yoloscope">关于 Yoloscope</h2>
+    <p data-en="Yoloscope is my independent studio. I build things for the hobbies I love and share them with friends.">这里是我的个人工作室 Yoloscope。我喜欢把日常遇到的小问题，做成可以和朋友一起用的作品。</p>
+    <p data-en="After a mystery game, I wonder what the other characters saw. At the piano, I want to know which key comes next. After a winter on the slopes, I wonder which trails I missed.">打完一本剧本杀，我想知道另一个角色看见了什么。学琴时，我想看清下一拍落在哪个键。一个雪季结束，我又想知道山上还有哪条路没滑过。</p>
+    <p data-en="Each question grew into a project. Pick one to try, or start the tour to see all six.">你可以挑一件直接试试，或打开展示模式，从第一件开始看。</p>
+    <div class="choices"><button class="pill" id="about-show"><svg aria-hidden="true"><use href="#show"/></svg><span data-en="Start the tour">从头看作品</span></button><button class="more" data-close data-en="Back to home">回到首页</button></div>
   </div>
 </dialog>
 <dialog id="share" aria-labelledby="share-title">
-  <button type="button" data-close aria-label="关闭"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <button class="circle close" data-close aria-label="关闭" data-en-aria-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
   <div class="panel center">
-    <h2 id="share-title">分享工作室</h2>
-    <img class="qr" width="218" height="218" src="assets/studio.png" alt="Yoloscope 工作室首页二维码" loading="lazy">
+    <h2 id="share-title" data-en="Share Yoloscope">分享工作室</h2>
+    <img class="qr" width="240" height="240" src="assets/studio.png" alt="Yoloscope 工作室首页二维码" data-en-alt="QR code for Yoloscope" loading="lazy">
     <a class="address" href="https://yoloscope.github.io/">yoloscope.github.io</a>
-    <div class="choices"><button type="button" class="launch" id="copy-link"><svg aria-hidden="true"><use href="#copy"/></svg>复制网址</button>
-    <a href="assets/studio.png" class="more" download="Yoloscope.png">保存二维码</a></div>
+    <div class="choices"><button class="pill" id="copy-link"><svg aria-hidden="true"><use href="#copy"/></svg><span data-en="Copy link">复制网址</span></button>
+    <a href="assets/studio.png" class="more" id="download-code" download="Yoloscope.png"><svg aria-hidden="true"><use href="#download"/></svg><span data-en="Save QR code">保存二维码</span></a></div>
     <div class="notice" id="copy-state" role="status"></div>
   </div>
 </dialog>
-<dialog id="guide" aria-labelledby="guide-title">
-  <button type="button" data-close aria-label="关闭"><svg aria-hidden="true"><use href="#close"/></svg></button>
+<dialog id="glimpse" aria-labelledby="glasses-title">
+  <button class="circle close" data-close aria-label="关闭" data-en-aria-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <div class="lens-demo">
+    <div class="hud" aria-live="polite">
+      <div id="demo-symbol" aria-hidden="true"></div>
+      <div><strong id="demo-main"></strong><small id="demo-sub"></small></div>
+    </div>
+  </div>
   <div class="panel">
-    <div class="type"><svg aria-hidden="true"><use href="#music"/></svg>钢琴谱库</div>
-    <h2 id="guide-title">第一次跟弹</h2>
+    <div class="type"><svg aria-hidden="true"><use href="#glasses"/></svg> Nimo Companion</div>
+    <h2 id="glasses-title" data-en="What do you see in the glasses?">眼镜里能看到什么？</h2>
+    <div class="samples" role="group" aria-label="选择示意场景" data-en-aria-label="Choose a scenario">
+      <button data-sample="0" aria-pressed="true" data-en="Translate">翻译</button>
+      <button data-sample="1" aria-pressed="false" data-en="Navigate">导航</button>
+      <button data-sample="2" aria-pressed="false" data-en="Prompt">提词</button>
+    </div>
+    <p id="sample-explanation"></p>
+    <p class="note" data-en="This is an illustration. The display varies by device and settings.">画面为功能示意，实际显示取决于设备与设置。</p>
+  </div>
+</dialog>
+<dialog id="guide" aria-labelledby="guide-title">
+  <button type="button" data-close aria-label="关闭" data-en-aria-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <div class="panel">
+    <div class="type"><svg aria-hidden="true"><use href="#notes"/></svg><span data-en="Piano Library">钢琴谱库</span></div>
+    <h2 id="guide-title" data-en="Your first practice session">第一次跟弹</h2>
     <ol>
-      <li><strong>听一遍。</strong>选一首曲子，点「整首示范」听双手怎么配合。</li>
-      <li><strong>放慢练。</strong>挑一小段，先分手练。金色是右手，青色是左手，拇指到小指从 1 数到 5。</li>
-      <li><strong>对准亮键。</strong>音块落到琴键时按下，灯灭时松开。弹稳后再合手，慢慢提速。</li>
+      <li><strong data-en="Listen first.">听一遍。</strong><span data-en=" Choose a piece and play the full demo to hear both hands together.">选一首曲子，点「整首示范」听双手怎么配合。</span></li>
+      <li><strong data-en="Slow it down.">放慢练。</strong><span data-en=" Practise a few bars with each hand. Gold is right, teal is left. Count from thumb (1) to little finger (5).">挑一小段，先分手练。金色是右手，青色是左手，拇指到小指从 1 数到 5。</span></li>
+      <li><strong data-en="Watch the keys.">对准亮键。</strong><span data-en=" Press when the bar reaches the key and release when the light fades. Put both hands together, then build up speed.">音块落到琴键时按下，灯灭时松开。弹稳后再合手，慢慢提速。</span></li>
     </ol>
-    <div class="choices"><a class="launch" href="./piano-library/">打开谱库<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    <a class="more" href="./piano-library/practice-qr.png" target="_blank" rel="noopener">平板扫码</a></div>
+    <div class="choices"><a class="launch" href="https://yoloscope.github.io/piano-library/" data-en="Open library">打开谱库<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="more" href="https://yoloscope.github.io/piano-library/practice-qr.png" target="_blank" rel="noopener" data-en="Tablet QR code">平板扫码</a></div>
   </div>
 </dialog>
 <dialog id="trailer" class="cinema" aria-labelledby="film-title">
-  <div class="bar"><h2 id="film-title">流氓叙事 <small>片头短片</small></h2>
-    <button type="button" data-close aria-label="关闭"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <div class="bar"><h2 id="film-title" data-en="Rogue Tales">流氓叙事 <small data-en="Opening film">片头短片</small></h2>
+    <button type="button" data-close aria-label="关闭" data-en-aria-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
   </div>
-  <video playsinline controls preload="none" poster="assets/pier.webp" aria-label="《流氓叙事》片头短片，含中文字幕和音乐" src="assets/opening.mp4"></video>
-  <div class="bar"><a class="more" href="./story.html">作品介绍</a><a class="next" href="./liumang-xushi/">进入游戏<svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+  <video playsinline controls preload="none" poster="assets/pier.webp" aria-label="《流氓叙事》片头短片，含中文字幕和音乐" data-en-aria-label="Opening film for Rogue Tales, with Chinese subtitles and music" src="assets/opening.mp4"></video>
+  <div class="bar"><a class="more" href="./story.html" data-en="Overview">作品介绍</a><a class="next" href="https://yoloscope.github.io/liumang-xushi/" data-en="Play now">进入游戏<svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
 </dialog>
 <dialog id="listen" class="music" aria-labelledby="music-title">
-  <button type="button" data-close aria-label="关闭"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <button type="button" data-close aria-label="关闭" data-en-aria-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
   <img class="sleeve" src="assets/piano.webp" alt="" width="1672" height="941" loading="lazy">
   <div class="panel">
-    <div class="type"><svg aria-hidden="true"><use href="#music"/></svg>钢琴独奏</div>
+    <div class="type"><svg aria-hidden="true"><use href="#notes"/></svg><span data-en="Solo piano">钢琴独奏</span></div>
     <h2 id="music-title">Another Day of Sun</h2>
-    <p>《爱乐之城》 · Justin Hurwitz</p>
-    <audio aria-label="Another Day of Sun 钢琴独奏示范" controls preload="none" src="./piano-library/another-day-of-sun.mp3"></audio>
-    <div class="choices"><a class="launch" href="./piano-library/another-day-of-sun.html">跟弹这首<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    <a href="./piano-library/another-day-of-sun.pdf" class="more" target="_blank" rel="noopener">查看琴谱</a></div>
+    <p data-en="La La Land · Justin Hurwitz">《爱乐之城》 · Justin Hurwitz</p>
+    <audio aria-label="Another Day of Sun 钢琴独奏示范" data-en-aria-label="Another Day of Sun, solo piano demo" controls preload="none" src="https://yoloscope.github.io/piano-library/another-day-of-sun.mp3"></audio>
+    <div class="choices"><a class="launch" href="https://yoloscope.github.io/piano-library/another-day-of-sun.html" data-en="Play along">跟弹这首<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a href="https://yoloscope.github.io/piano-library/another-day-of-sun.pdf" class="more" target="_blank" rel="noopener" data-en="View score">查看琴谱</a></div>
   </div>
 </dialog>
 </body>

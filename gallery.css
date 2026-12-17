@@ -1,0 +1,47 @@
+.eyebrow .towns{font-weight:400;color:inherit}
+.english-title,html:lang(en) h1 img{display:none}
+html:lang(en) h1{margin-left:0;width:100%}
+html:lang(en) .english-title{display:block;font:700 clamp(42px,5.3vw,89px)/1.06 var(--serif);letter-spacing:-.055em}
+html:lang(en) .eyebrow{letter-spacing:.03em;gap:10px}
+html:lang(en) h2,html:lang(en) .story,html:lang(en) .motto,html:lang(en) .play{letter-spacing:0}
+html:lang(en) .story{line-height:1.65}
+html:lang(en) .actions{gap:clamp(14px,2vw,36px)}
+html:lang(en) .play{max-width:170px}
+html:lang(en) .darktop h2{font-size:17px}
+.feature-page .address{overflow-wrap:anywhere}
+@media(min-width:861px) and (max-width:1100px){
+  html:lang(en) .watch time{display:none}
+  html:lang(en) .play{width:145px;padding-inline:18px}
+  html:lang(en) .eyebrow{font-size:12px}
+}
+@media(max-width:860px){
+  .feature-page nav{gap:13px}
+  html:lang(en) .english-title{font-size:clamp(35px,6.5vw,48px)}
+  html:lang(en) .motto{display:none}
+  html:lang(en) footer{justify-content:flex-end}
+}
+@media(max-width:590px){
+  .feature-page nav .hair,.feature-page nav [data-open] span{display:none}
+  .feature-page nav{gap:11px}
+  .feature-page header .brand{gap:5px}
+  .feature-page .lang-switch{gap:0}
+  .feature-page .all-works{gap:4px}
+  .feature-page .all-works svg{width:14px}
+  .feature-page .all-works span{white-space:nowrap}
+  .feature-page .wrap{width:92%}
+  html:lang(en) .english-title{font-size:39px}
+  html:lang(en) .play{width:40vw;padding-inline:15px;font-size:15px}
+  html:lang(en) h2{line-height:1.24;font-size:22px}
+  html:lang(en) .story{font-size:14px}
+  html:lang(en) .watch{gap:7px}
+  html:lang(en) footer{justify-content:center;font-size:12px}
+  html:lang(en) footer>div{gap:12px}
+  html:lang(en) footer button{font-size:12px}
+}
+@media(max-width:389px){
+  .feature-page header .brand span{font-size:23px}
+  .feature-page nav{gap:8px}
+  html:lang(en) .watch time{display:none}
+  html:lang(en) footer .credit{display:none}
+  html:lang(en) .eyebrow{font-size:11px}
+}
